@@ -1,0 +1,2047 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chicken Broast | تشيكن بروست - الأقصر</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cairo (Arabic) & Plus Jakarta Sans (English) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="icon" type="image/png" href="ghrac.png">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        arabic: ['Cairo', 'sans-serif'],
+                        english: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            gold: '#F59E0B',
+                            amber: '#D97706',
+                            crimson: '#DC2626',
+                            dark: '#0A0A0C',
+                            surface: '#141418',
+                            card: '#1C1C22',
+                        }
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': {transform: 'translateY(0)'},
+                            '50%': {transform: 'translateY(-12px)'},
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #0A0A0C;
+            color: #F8FAFC;
+            overflow-x: hidden;
+        }
+
+        body[dir="rtl"] {
+            font-family: 'Cairo', sans-serif;
+        }
+
+        body[dir="ltr"] {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #0A0A0C;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #27272A;
+            border-radius: 9999px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #F59E0B;
+        }
+
+        /* Glassmorphism */
+        .glass {
+            background: rgba(20, 20, 24, 0.75);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .glass-card {
+            background: linear-gradient(145deg, rgba(28, 28, 34, 0.9) 0%, rgba(20, 20, 24, 0.95) 100%);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .glass-card:hover {
+            border-color: rgba(245, 158, 11, 0.4);
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px -15px rgba(245, 158, 11, 0.15);
+        }
+
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #FDE68A 0%, #F59E0B 50%, #D97706 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+
+<body class="antialiased selection:bg-amber-500 selection:text-black">
+
+    <!-- Top Live Status Bar -->
+    <div
+        class="bg-gradient-to-r from-amber-600 via-amber-500 to-red-600 text-black text-xs sm:text-sm font-bold py-2 px-4">
+        <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+                <span class="relative flex h-2.5 w-2.5">
+                    <span
+                        class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-900 opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-950"></span>
+                </span>
+                <span data-i18n="topStatus">مفتوح الآن • يغلق الساعة 3:00 صباحاً</span>
+                <span class="hidden md:inline opacity-75">|</span>
+                <span class="hidden md:inline" data-i18n="topLocation">المحطة، مدينة الأقصر</span>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="tel:01003877136" class="flex items-center gap-1 hover:underline" dir="ltr">
+                    <i data-lucide="phone-call" class="w-3.5 h-3.5"></i>
+                    <span>010 03877136</span>
+                </a>
+                <span class="bg-black/20 px-2 py-0.5 rounded-full text-[11px]" data-i18n="priceRange">E£ 1 – 400 /
+                    للشخص</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="sticky top-0 z-40 glass border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <!-- Brand Logo -->
+            <a href="#" class="flex items-center gap-3 group">
+                <div
+                    class="w-12 h-12 rounded-2xl bg-gradient-to-br from-amber-400 to-red-600 p-0.5 shadow-lg shadow-amber-500/20 group-hover:scale-105 transition-transform">
+                    <div class="w-full h-full bg-brand-dark rounded-[14px] flex items-center justify-center">
+                        <!-- Custom Chicken Broast SVG Icon -->
+                        <svg class="w-7 h-7 text-amber-500" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path
+                                d="M15.5 3.5c2.5 0 4.5 2 4.5 4.5 0 1.8-1 3.3-2.5 4.1-.7.4-1.2 1-1.4 1.8l-.6 2.1c-.3 1-1.2 1.7-2.2 1.7h-2.6c-1 0-1.9-.7-2.2-1.7l-.6-2.1c-.2-.8-.7-1.4-1.4-1.8C5 11.3 4 9.8 4 8c0-2.5 2-4.5 4.5-4.5 1.4 0 2.6.6 3.5 1.6.9-1 2.1-1.6 3.5-1.6z" />
+                            <path d="M9 18v2a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2v-2" />
+                            <path d="M12 7v4M10 9h4" />
+                        </svg>
+                    </div>
+                </div>
+                <div>
+                    <span class="block text-xl font-black tracking-tight text-white leading-none">CHICKEN BROAST</span>
+                    <span class="block text-xs font-bold text-amber-400 mt-1" data-i18n="brandSub">تشيكن بروست •
+                        الأقصر</span>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-zinc-300">
+                <a href="#home" class="hover:text-amber-400 transition-colors" data-i18n="navHome">الرئيسية</a>
+                <a href="#offers" class="hover:text-amber-400 transition-colors text-amber-400"
+                    data-i18n="navOffers">عروض التوفير</a>
+                <a href="#menu" class="hover:text-amber-400 transition-colors" data-i18n="navMenu">قائمة الطعام</a>
+                <a href="#booking-section" class="hover:text-amber-400 transition-colors" data-i18n="navBooking">حجز
+                    طاولة</a>
+                <a href="#reviews" class="hover:text-amber-400 transition-colors" data-i18n="navReviews">آراء الزوار
+                    (756)</a>
+                <a href="#location" class="hover:text-amber-400 transition-colors" data-i18n="navLocation">الموقع
+                    والخريطة</a>
+            </nav>
+
+            <!-- Action Controls -->
+            <div class="flex items-center gap-2 sm:gap-3">
+                <!-- Quick Book Table Header Button -->
+                <a href="#booking-section"
+                    class="hidden md:flex px-3.5 py-2 rounded-xl bg-white/5 hover:bg-amber-500/20 border border-amber-500/30 text-xs sm:text-sm font-bold text-amber-400 items-center gap-1.5 transition-all">
+                    <i data-lucide="calendar-check" class="w-4 h-4"></i>
+                    <span data-i18n="bookTableNav">احجز طاولتك</span>
+                </a>
+
+                <!-- Language Switcher -->
+                <button onclick="toggleLanguage()"
+                    class="px-3.5 py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-xs sm:text-sm font-bold text-amber-400 flex items-center gap-1.5 transition-all active:scale-95">
+                    <i data-lucide="globe" class="w-4 h-4"></i>
+                    <span id="langBtnText">English</span>
+                </button>
+
+                <!-- Cart Button -->
+                <button onclick="toggleCart(true)"
+                    class="relative px-4 py-2.5 rounded-xl bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-black font-extrabold text-xs sm:text-sm flex items-center gap-2 shadow-lg shadow-amber-500/25 transition-all active:scale-95">
+                    <i data-lucide="shopping-bag" class="w-4 h-4"></i>
+                    <span class="hidden sm:inline" data-i18n="cartBtn">سلة الطلبات</span>
+                    <span id="cartCountBadge"
+                        class="bg-black text-amber-400 text-xs font-black w-5 h-5 rounded-full flex items-center justify-center">0</span>
+                </button>
+
+                <!-- Mobile Menu Toggle -->
+                <button onclick="toggleMobileMenu()"
+                    class="lg:hidden p-2.5 rounded-xl bg-white/5 border border-white/10 text-white">
+                    <i data-lucide="menu" class="w-5 h-5"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobileMenu" class="hidden lg:hidden border-t border-white/10 bg-brand-surface px-4 py-4 space-y-3">
+            <a href="#home" onclick="toggleMobileMenu()"
+                class="block py-2 text-zinc-200 hover:text-amber-400 font-semibold" data-i18n="navHome">الرئيسية</a>
+            <a href="#offers" onclick="toggleMobileMenu()" class="block py-2 text-amber-400 font-bold"
+                data-i18n="navOffers">عروض التوفير</a>
+            <a href="#menu" onclick="toggleMobileMenu()"
+                class="block py-2 text-zinc-200 hover:text-amber-400 font-semibold" data-i18n="navMenu">قائمة الطعام</a>
+            <a href="#booking-section" onclick="toggleMobileMenu()"
+                class="block py-2 text-zinc-200 hover:text-amber-400 font-semibold" data-i18n="navBooking">حجز طاولة</a>
+            <a href="#reviews" onclick="toggleMobileMenu()"
+                class="block py-2 text-zinc-200 hover:text-amber-400 font-semibold" data-i18n="navReviews">آراء الزوار
+                (756)</a>
+            <a href="#location" onclick="toggleMobileMenu()"
+                class="block py-2 text-zinc-200 hover:text-amber-400 font-semibold" data-i18n="navLocation">الموقع
+                والخريطة</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative pt-12 pb-20 lg:pt-20 lg:pb-28 overflow-hidden">
+        <!-- Ambient Glow Effects -->
+        <div class="absolute top-20 start-10 w-72 h-72 bg-amber-500/15 rounded-full blur-[120px] pointer-events-none">
+        </div>
+        <div class="absolute bottom-10 end-10 w-96 h-96 bg-red-600/15 rounded-full blur-[140px] pointer-events-none">
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <!-- Text Content -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-start">
+                    <!-- Google Rating Pill -->
+                    <div
+                        class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-white/5 border border-white/10 backdrop-blur-md">
+                        <div class="flex items-center text-amber-400">
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            <span class="font-black text-white ms-1">4.2</span>
+                        </div>
+                        <span class="text-zinc-500">•</span>
+                        <span class="text-xs sm:text-sm text-zinc-300 font-medium" data-i18n="heroBadge">أكثر من 756
+                            تقييم حقيقي في قلب الأقصر</span>
+                    </div>
+
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-[1.15]">
+                        <span class="block text-white" data-i18n="heroTitle1">تجربة البروست الذهبي</span>
+                        <span class="block gold-gradient-text mt-2" data-i18n="heroTitle2">الأكثر قرمشة في الأقصر</span>
+                    </h1>
+
+                    <p class="text-zinc-400 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed"
+                        data-i18n="heroDesc">
+                        استمتع بأشهى وجبات الدجاج المقرمش الطازج، التتبيلة السرية الغنية، والخدمة السريعة حتى الساعة 3
+                        صباحاً. متوفر للصالة، التيك أواي، والتوصيل السريع لجميع أنحاء الأقصر.
+                    </p>
+
+                    <!-- Service Badges -->
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3 pt-1">
+                        <span
+                            class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-xs font-bold">
+                            <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+                            <span data-i18n="srvDineIn">صالة طعام (Dine-in)</span>
+                        </span>
+                        <span
+                            class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-amber-500/10 border border-amber-500/20 text-amber-400 text-xs font-bold">
+                            <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+                            <span data-i18n="srvTakeaway">استلام من الفرع (Takeaway)</span>
+                        </span>
+                        <span
+                            class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-red-500/10 border border-red-500/20 text-red-400 text-xs font-bold">
+                            <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+                            <span data-i18n="srvDelivery">توصيل سريع (Delivery)</span>
+                        </span>
+                    </div>
+
+                    <!-- Primary CTAs -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-4">
+                        <a href="#menu"
+                            class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-black font-black text-base shadow-xl shadow-amber-500/25 flex items-center justify-center gap-2 transition-all hover:scale-[1.02]">
+                            <i data-lucide="utensils" class="w-5 h-5"></i>
+                            <span data-i18n="ctaOrder">اطلب وجبتك الآن</span>
+                        </a>
+                        <a href="#booking-section"
+                            class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-white/10 hover:bg-white/15 border border-amber-500/30 text-amber-400 font-bold text-base flex items-center justify-center gap-2 transition-all">
+                            <i data-lucide="calendar-heart" class="w-5 h-5"></i>
+                            <span data-i18n="ctaBookHero">احجز طاولتك</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hero Visual Showcase -->
+                <div class="lg:col-span-5 relative">
+                    <div
+                        class="relative rounded-3xl overflow-hidden border border-white/10 shadow-2xl shadow-black/80 group">
+                        <img src="https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?auto=format&fit=crop&w=900&q=85"
+                            onerror="this.src='https://placehold.co/800x700/1C1C22/F59E0B?text=Chicken+Broast+Luxor'"
+                            alt="Chicken Broast Crispy Meal"
+                            class="w-full h-[380px] sm:h-[460px] object-cover group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-brand-dark via-brand-dark/20 to-transparent">
+                        </div>
+
+                        <!-- Floating Popular Tag -->
+                        <div class="absolute top-4 start-4 px-4 py-2 rounded-2xl glass flex items-center gap-2">
+                            <span class="w-2.5 h-2.5 rounded-full bg-amber-400 animate-ping"></span>
+                            <span class="text-xs font-extrabold text-white" data-i18n="heroImgBadge">الأكثر مبيعاً: وجبة
+                                البروست الكاملة</span>
+                        </div>
+
+                        <!-- Bottom Card Overlay -->
+                        <div
+                            class="absolute bottom-4 inset-x-4 p-4 rounded-2xl glass flex items-center justify-between">
+                            <div>
+                                <p class="text-xs text-amber-400 font-bold" data-i18n="heroCardLabel">عرض العشاء المميز
+                                    (Dinner Set)</p>
+                                <p class="text-base sm:text-lg font-black text-white" data-i18n="heroCardTitle">وجبة
+                                    دجاج مقرمش + مشروبات</p>
+                            </div>
+                            <button onclick="quickAddHeroMeal()"
+                                class="px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-black font-black text-xs sm:text-sm transition-transform active:scale-95">
+                                <span data-i18n="addBtn">+ أضف</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Restaurant Quick Info & Live Crowd Bar -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-6 relative z-20">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+            <!-- Address Card -->
+            <div class="glass-card p-5 rounded-2xl flex items-start gap-4">
+                <div
+                    class="w-11 h-11 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center shrink-0">
+                    <i data-lucide="map-pin" class="w-5 h-5"></i>
+                </div>
+                <div>
+                    <h3 class="text-xs font-bold text-zinc-400 uppercase" data-i18n="infoAddrLabel">العنوان</h3>
+                    <p class="text-sm font-bold text-white mt-1" data-i18n="infoAddrVal">المحطة، مدينة الأقصر، محافظة
+                        الأقصر 85951</p>
+                    <button onclick="copyText('MJWV+RC Luxor')"
+                        class="mt-2 inline-flex items-center gap-1.5 text-xs text-amber-400 hover:text-amber-300 font-semibold">
+                        <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                        <span>Plus Code: MJWV+RC Luxor</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Hours Card -->
+            <div class="glass-card p-5 rounded-2xl flex items-start gap-4">
+                <div
+                    class="w-11 h-11 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center shrink-0">
+                    <i data-lucide="clock" class="w-5 h-5"></i>
+                </div>
+                <div>
+                    <h3 class="text-xs font-bold text-zinc-400 uppercase" data-i18n="infoHoursLabel">ساعات العمل</h3>
+                    <p class="text-sm font-bold text-emerald-400 mt-1" data-i18n="infoHoursVal">مفتوح الآن • حتى 3:00 ص
+                    </p>
+                    <p class="text-xs text-zinc-400 mt-1" data-i18n="infoHoursSub">يومياً لخدمة الغداء والعشاء المتأخر
+                    </p>
+                </div>
+            </div>
+
+            <!-- Contact Card -->
+            <div class="glass-card p-5 rounded-2xl flex items-start gap-4">
+                <div
+                    class="w-11 h-11 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center shrink-0">
+                    <i data-lucide="phone" class="w-5 h-5"></i>
+                </div>
+                <div>
+                    <h3 class="text-xs font-bold text-zinc-400 uppercase" data-i18n="infoPhoneLabel">الخط الساخن
+                        والطلبات</h3>
+                    <p class="text-base font-black text-white mt-1" dir="ltr">010 03877136</p>
+                    <div class="flex items-center gap-3 mt-2">
+                        <a href="tel:01003877136" class="text-xs text-blue-400 hover:underline font-bold"
+                            data-i18n="callNow">اتصال مباشر</a>
+                        <span class="text-zinc-600">•</span>
+                        <button onclick="copyText('01003877136')"
+                            class="text-xs text-zinc-400 hover:text-white font-semibold" data-i18n="copyNum">نسخ
+                            الرقم</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Live Busyness Card -->
+            <div class="glass-card p-5 rounded-2xl flex items-start gap-4">
+                <div
+                    class="w-11 h-11 rounded-xl bg-purple-500/10 text-purple-400 flex items-center justify-center shrink-0">
+                    <i data-lucide="activity" class="w-5 h-5"></i>
+                </div>
+                <div class="w-full">
+                    <div class="flex items-center justify-between">
+                        <h3 class="text-xs font-bold text-zinc-400 uppercase" data-i18n="infoLiveLabel">حالة الزحام الآن
+                        </h3>
+                        <span class="px-2 py-0.5 rounded-md bg-amber-500/20 text-amber-400 text-[10px] font-black"
+                            data-i18n="liveBadge">مباشر</span>
+                    </div>
+                    <p class="text-sm font-bold text-white mt-1" data-i18n="infoLiveVal">مزدحم قليلاً (A little busy)
+                    </p>
+                    <!-- Mini Popular Times Bars -->
+                    <div class="flex items-end gap-1 h-6 mt-2" title="Popular times">
+                        <div class="w-full bg-zinc-700 h-2 rounded-t"></div>
+                        <div class="w-full bg-zinc-700 h-3 rounded-t"></div>
+                        <div class="w-full bg-zinc-600 h-4 rounded-t"></div>
+                        <div class="w-full bg-amber-500/60 h-5 rounded-t"></div>
+                        <div class="w-full bg-amber-400 h-6 rounded-t animate-pulse"></div>
+                        <div class="w-full bg-zinc-600 h-4 rounded-t"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Exclusive Combos & Offers Banner Section -->
+    <section id="offers" class="pt-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+            <div>
+                <span
+                    class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-red-600/20 border border-red-500/30 text-red-400 text-xs font-black uppercase">
+                    <i data-lucide="flame" class="w-3.5 h-3.5"></i>
+                    <span data-i18n="offersBadge">عروض حصرية لفترة محدودة</span>
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-black text-white mt-2" data-i18n="offersTitle">باقات التوفير
+                    والولائم</h2>
+            </div>
+            <p class="text-zinc-400 text-sm" data-i18n="offersSub">خصومات تصل إلى 20% عند الطلب المباشر من الموقع</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6">
+            <!-- Offer Card 1 -->
+            <div
+                class="relative rounded-3xl overflow-hidden bg-gradient-to-br from-amber-600/20 via-brand-card to-brand-surface border border-amber-500/30 p-6 sm:p-8 flex flex-col sm:flex-row items-center gap-6 group">
+                <img src="https://images.unsplash.com/photo-1513639776629-7b61b0ac49cb?auto=format&fit=crop&w=500&q=80"
+                    onerror="this.src='https://placehold.co/400x400/1C1C22/F59E0B?text=Mega+Box'"
+                    alt="Mega Family Feast"
+                    class="w-full sm:w-44 h-44 rounded-2xl object-cover shadow-xl group-hover:scale-105 transition-transform">
+                <div class="flex-1 space-y-3 text-center sm:text-start">
+                    <div class="inline-block px-2.5 py-1 rounded-lg bg-amber-500 text-black text-xs font-black"
+                        data-i18n="offer1Tag">الأوفر للعائلات</div>
+                    <h3 class="text-xl font-black text-white" data-i18n="offer1Title">بوكس اللمة الملكي (12 قطعة)</h3>
+                    <p class="text-xs text-zinc-300 leading-relaxed" data-i18n="offer1Desc">12 قطعة بروست مقرمش + 3
+                        بطاطس عائلي + 3 كول سلو + 6 خبز + ثومية + لتر بيبسي.</p>
+                    <div class="flex items-center justify-center sm:justify-start gap-3 pt-1">
+                        <span class="text-2xl font-black text-amber-400">E£ 490</span>
+                        <span class="text-sm text-zinc-500 line-through">E£ 580</span>
+                    </div>
+                    <button onclick="addToCart(13)"
+                        class="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-black font-black text-xs transition-all">
+                        <span data-i18n="grabOfferBtn">اطلب العرض الآن</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Offer Card 2 -->
+            <div
+                class="relative rounded-3xl overflow-hidden bg-gradient-to-br from-red-600/20 via-brand-card to-brand-surface border border-red-500/30 p-6 sm:p-8 flex flex-col sm:flex-row items-center gap-6 group">
+                <img src="https://images.unsplash.com/photo-1606755962773-d324e0a13086?auto=format&fit=crop&w=500&q=80"
+                    onerror="this.src='https://placehold.co/400x400/1C1C22/DC2626?text=Duo+Combo'"
+                    alt="Duo Sandwich Combo"
+                    class="w-full sm:w-44 h-44 rounded-2xl object-cover shadow-xl group-hover:scale-105 transition-transform">
+                <div class="flex-1 space-y-3 text-center sm:text-start">
+                    <div class="inline-block px-2.5 py-1 rounded-lg bg-red-600 text-white text-xs font-black"
+                        data-i18n="offer2Tag">عرض الأصحاب</div>
+                    <h3 class="text-xl font-black text-white" data-i18n="offer2Title">كومبو الساندوتش المزدوج (Duo)</h3>
+                    <p class="text-xs text-zinc-300 leading-relaxed" data-i18n="offer2Desc">2 ساندوتش سوبريم كرانشي كبير
+                        + 2 بطاطس محمرة + 2 كول سلو + 2 مشروب غازي.</p>
+                    <div class="flex items-center justify-center sm:justify-start gap-3 pt-1">
+                        <span class="text-2xl font-black text-amber-400">E£ 215</span>
+                        <span class="text-sm text-zinc-500 line-through">E£ 260</span>
+                    </div>
+                    <button onclick="addToCart(14)"
+                        class="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-white hover:bg-amber-400 text-black font-black text-xs transition-all">
+                        <span data-i18n="grabOfferBtn">اطلب العرض الآن</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section with Search, Interactive Filters & Cart Integration -->
+    <section id="menu" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+            <div>
+                <span class="text-amber-400 font-bold text-sm tracking-wider uppercase" data-i18n="menuSub">قائمة الطعام
+                    الفاخرة</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-white mt-1" data-i18n="menuTitle">اختر وجبتك المفضلة
+                </h2>
+                <p class="text-zinc-400 text-sm mt-2" data-i18n="menuDesc">متوسط السعر للشخص E£ 1 – 400 • جميع الوجبات
+                    تُحضر طازجة عند الطلب</p>
+            </div>
+
+            <!-- Live Menu Search Bar -->
+            <div class="relative w-full lg:w-72">
+                <i data-lucide="search" class="w-4 h-4 text-zinc-400 absolute top-1/2 -translate-y-1/2 start-3.5"></i>
+                <input type="text" id="menuSearchInput" oninput="renderMenu()"
+                    placeholder="ابحث في المنيو... / Search menu..."
+                    class="w-full ps-10 pe-4 py-2.5 rounded-xl bg-white/5 border border-white/10 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-amber-500">
+            </div>
+        </div>
+
+        <!-- Category Tabs -->
+        <div class="flex flex-wrap gap-2 mb-8" id="categoryTabs">
+            <button onclick="filterMenu('all')" data-cat="all"
+                class="cat-btn active px-4 py-2.5 rounded-xl bg-amber-500 text-black font-extrabold text-xs sm:text-sm transition-all"
+                data-i18n="catAll">الكل (14)</button>
+            <button onclick="filterMenu('broast')" data-cat="broast"
+                class="cat-btn px-4 py-2.5 rounded-xl bg-white/5 hover:bg-white/10 text-zinc-300 font-bold text-xs sm:text-sm transition-all"
+                data-i18n="catBroast">وجبات البروست</button>
+            <button onclick="filterMenu('sandwiches')" data-cat="sandwiches"
+                class="cat-btn px-4 py-2.5 rounded-xl bg-white/5 hover:bg-white/10 text-zinc-300 font-bold text-xs sm:text-sm transition-all"
+                data-i18n="catSandwiches">ساندوتشات الدجاج</button>
+            <button onclick="filterMenu('rizo')" data-cat="rizo"
+                class="cat-btn px-4 py-2.5 rounded-xl bg-white/5 hover:bg-white/10 text-zinc-300 font-bold text-xs sm:text-sm transition-all"
+                data-i18n="catRizo">ريزو وستربس</button>
+            <button onclick="filterMenu('family')" data-cat="family"
+                class="cat-btn px-4 py-2.5 rounded-xl bg-white/5 hover:bg-white/10 text-zinc-300 font-bold text-xs sm:text-sm transition-all"
+                data-i18n="catFamily">وجبات العشاء والعائلة</button>
+            <button onclick="filterMenu('sides')" data-cat="sides"
+                class="cat-btn px-4 py-2.5 rounded-xl bg-white/5 hover:bg-white/10 text-zinc-300 font-bold text-xs sm:text-sm transition-all"
+                data-i18n="catSides">مقبلات ومشروبات</button>
+        </div>
+
+        <!-- Menu Grid -->
+        <div id="menuGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Populated dynamically via JS -->
+        </div>
+    </section>
+
+    <!-- Full Interactive Table Reservation Section -->
+    <section id="booking-section"
+        class="py-20 bg-gradient-to-b from-brand-surface to-brand-dark border-y border-white/5 relative overflow-hidden">
+        <div class="absolute top-0 end-0 w-96 h-96 bg-amber-500/10 rounded-full blur-[140px] pointer-events-none"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-10 items-center">
+                <!-- Left Info & Atmosphere Highlights -->
+                <div class="lg:col-span-5 space-y-6">
+                    <span
+                        class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-400 text-xs font-bold">
+                        <i data-lucide="sparkles" class="w-4 h-4"></i>
+                        <span data-i18n="bookBadge">حجز فوري ومجاني • صالة مكيفة</span>
+                    </span>
+                    <h2 class="text-3xl sm:text-4xl font-black text-white leading-tight" data-i18n="bookSecTitle">احجز
+                        طاولتك واستمتع بأجواء مميزة</h2>
+                    <p class="text-zinc-400 text-sm leading-relaxed" data-i18n="bookSecDesc">
+                        سواء كنت تخطط لعشاء عائلي، تجمع مع الأصدقاء، أو وجبة سريعة بعد جولة سياحية في الأقصر، نضمن لك
+                        طاولة جاهزة وخدمة راقية بدون أي انتظار.
+                    </p>
+
+                    <div class="space-y-4 pt-2">
+                        <div class="flex items-center gap-4 p-4 rounded-2xl bg-white/5 border border-white/5">
+                            <div
+                                class="w-10 h-10 rounded-xl bg-amber-500/15 text-amber-400 flex items-center justify-center shrink-0">
+                                <i data-lucide="users" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white text-sm" data-i18n="feat1Title">جلسات عائلية وأفراد</h4>
+                                <p class="text-xs text-zinc-400" data-i18n="feat1Desc">طاولات مريحة تتسع من فردين حتى 16
+                                    فرداً</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center gap-4 p-4 rounded-2xl bg-white/5 border border-white/5">
+                            <div
+                                class="w-10 h-10 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center shrink-0">
+                                <i data-lucide="clock" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white text-sm" data-i18n="feat2Title">متاح حتى الساعة 3:00
+                                    صباحاً</h4>
+                                <p class="text-xs text-zinc-400" data-i18n="feat2Desc">استقبال الحجوزات طوال اليوم
+                                    والسهرة</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center gap-4 p-4 rounded-2xl bg-white/5 border border-white/5">
+                            <div
+                                class="w-10 h-10 rounded-xl bg-purple-500/15 text-purple-400 flex items-center justify-center shrink-0">
+                                <i data-lucide="utensils-crossed" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white text-sm" data-i18n="feat3Title">إمكانية تجهيز الطعام
+                                    مسبقاً</h4>
+                                <p class="text-xs text-zinc-400" data-i18n="feat3Desc">اطلب وجباتك لتصل ساخنة فور جلوسك
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Interactive Reservation Form -->
+                <div class="lg:col-span-7 glass-card p-6 sm:p-10 rounded-3xl border border-amber-500/20 shadow-2xl">
+                    <form id="tableReservationForm" onsubmit="handleFullTableBooking(event)" class="space-y-5">
+                        <div class="flex items-center justify-between border-b border-white/10 pb-4">
+                            <h3 class="text-xl font-black text-white" data-i18n="formBookHeader">بيانات حجز الطاولة</h3>
+                            <span class="text-xs text-emerald-400 font-bold flex items-center gap-1">
+                                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                                <span data-i18n="instantConfirm">تأكيد فوري</span>
+                            </span>
+                        </div>
+
+                        <!-- Seating Zone Selection -->
+                        <div>
+                            <label class="block text-xs font-bold text-zinc-400 mb-2" data-i18n="zoneLabel">اختر منطقة
+                                الجلوس المفضلة:</label>
+                            <div class="grid grid-cols-3 gap-2.5">
+                                <button type="button" onclick="selectZone('family')" id="zone-family"
+                                    class="zone-btn py-2.5 px-3 rounded-xl bg-amber-500 text-black font-extrabold text-xs flex items-center justify-center gap-1.5 transition-all">
+                                    <i data-lucide="home" class="w-3.5 h-3.5"></i>
+                                    <span data-i18n="zoneFamily">صالة العائلات</span>
+                                </button>
+                                <button type="button" onclick="selectZone('main')" id="zone-main"
+                                    class="zone-btn py-2.5 px-3 rounded-xl bg-white/5 text-zinc-300 font-bold text-xs flex items-center justify-center gap-1.5 transition-all">
+                                    <i data-lucide="coffee" class="w-3.5 h-3.5"></i>
+                                    <span data-i18n="zoneMain">الصالة الرئيسية</span>
+                                </button>
+                                <button type="button" onclick="selectZone('window')" id="zone-window"
+                                    class="zone-btn py-2.5 px-3 rounded-xl bg-white/5 text-zinc-300 font-bold text-xs flex items-center justify-center gap-1.5 transition-all">
+                                    <i data-lucide="sun" class="w-3.5 h-3.5"></i>
+                                    <span data-i18n="zoneWindow">بجوار الواجهة</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Guest Count Pills -->
+                        <div>
+                            <label class="block text-xs font-bold text-zinc-400 mb-2" data-i18n="guestsLabel">عدد
+                                الضيوف:</label>
+                            <div class="grid grid-cols-5 gap-2">
+                                <button type="button" onclick="selectGuests(2)"
+                                    class="guest-pill py-2 rounded-xl bg-white/5 hover:bg-white/10 text-zinc-300 font-bold text-xs">2</button>
+                                <button type="button" onclick="selectGuests(4)"
+                                    class="guest-pill py-2 rounded-xl bg-amber-500 text-black font-black text-xs">4</button>
+                                <button type="button" onclick="selectGuests(6)"
+                                    class="guest-pill py-2 rounded-xl bg-white/5 hover:bg-white/10 text-zinc-300 font-bold text-xs">6</button>
+                                <button type="button" onclick="selectGuests(8)"
+                                    class="guest-pill py-2 rounded-xl bg-white/5 hover:bg-white/10 text-zinc-300 font-bold text-xs">8</button>
+                                <button type="button" onclick="selectGuests(12)"
+                                    class="guest-pill py-2 rounded-xl bg-white/5 hover:bg-white/10 text-zinc-300 font-bold text-xs">10+</button>
+                            </div>
+                        </div>
+
+                        <!-- Name & Phone -->
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold text-zinc-400 mb-1.5"
+                                    data-i18n="resNameLabel">الاسم بالكامل *</label>
+                                <input type="text" id="resFullName" required placeholder="أحمد محمد / John Doe"
+                                    class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-sm text-white focus:outline-none focus:border-amber-500">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-zinc-400 mb-1.5"
+                                    data-i18n="resPhoneLabel">رقم الموبايل *</label>
+                                <input type="tel" id="resPhoneNum" required placeholder="010 XXXXXXXX"
+                                    class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-sm text-white focus:outline-none focus:border-amber-500">
+                            </div>
+                        </div>
+
+                        <!-- Date, Time & Occasion -->
+                        <div class="grid sm:grid-cols-3 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold text-zinc-400 mb-1.5"
+                                    data-i18n="resDateLabel">التاريخ *</label>
+                                <input type="date" id="resDate" required
+                                    class="w-full px-3.5 py-3 rounded-xl bg-white/5 border border-white/10 text-sm text-white focus:outline-none focus:border-amber-500">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-zinc-400 mb-1.5"
+                                    data-i18n="resTimeLabel">الوقت *</label>
+                                <select id="resTime"
+                                    class="w-full px-3.5 py-3 rounded-xl bg-brand-dark border border-white/10 text-sm text-white focus:outline-none focus:border-amber-500">
+                                    <option value="14:00">2:00 PM (غداء)</option>
+                                    <option value="16:00">4:00 PM</option>
+                                    <option value="18:00">6:00 PM</option>
+                                    <option value="20:00" selected>8:00 PM (عشاء)</option>
+                                    <option value="21:30">9:30 PM</option>
+                                    <option value="23:00">11:00 PM</option>
+                                    <option value="01:00">1:00 AM (سهرة)</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-zinc-400 mb-1.5"
+                                    data-i18n="resOccasionLabel">المناسبة</label>
+                                <select id="resOccasion"
+                                    class="w-full px-3.5 py-3 rounded-xl bg-brand-dark border border-white/10 text-sm text-white focus:outline-none focus:border-amber-500">
+                                    <option value="عشاء عادي" data-i18n="occCasual">وجبة عادية</option>
+                                    <option value="تجمع عائلي" data-i18n="occFamily">تجمع عائلي</option>
+                                    <option value="عيد ميلاد" data-i18n="occBirthday">عيد ميلاد</option>
+                                    <option value="مجموعة سياحية" data-i18n="occTour">مجموعة سياحية</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Notes & Pre-order Checkbox -->
+                        <div>
+                            <input type="text" id="resNotes"
+                                placeholder="ملاحظات إضافية (مثال: كرسي أطفال، تجهيز الطلب قبل الوصول...)"
+                                class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-sm text-white focus:outline-none focus:border-amber-500">
+                        </div>
+
+                        <label class="flex items-center gap-2.5 cursor-pointer select-none">
+                            <input type="checkbox" id="includeCartInBooking" checked
+                                class="w-4 h-4 rounded accent-amber-500">
+                            <span class="text-xs text-zinc-300" data-i18n="includeCartCheck">إرفاق وجبات سلة الطلبات
+                                الحالية مع الحجز لتجهيزها مسبقاً</span>
+                        </label>
+
+                        <button type="submit"
+                            class="w-full py-4 rounded-2xl bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-black font-black text-sm sm:text-base shadow-xl shadow-amber-500/20 flex items-center justify-center gap-2 transition-all active:scale-[0.99]">
+                            <i data-lucide="calendar-check-2" class="w-5 h-5"></i>
+                            <span data-i18n="submitFullBookBtn">تأكيد حجز الطاولة الآن عبر واتساب</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Highlights & Popular Times Interactive Analytics -->
+    <section id="highlights" class="py-16 bg-brand-surface/60 border-y border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-10 items-center">
+                <!-- Popularity Chart -->
+                <div class="lg:col-span-6 glass-card p-6 sm:p-8 rounded-3xl">
+                    <div class="flex items-center justify-between mb-6">
+                        <div>
+                            <h3 class="text-xl font-black text-white" data-i18n="popTitle">أوقات الذروة والإقبال</h3>
+                            <p class="text-xs text-zinc-400 mt-1" data-i18n="popSub">خطط لزيارتك أو اطلب أونلاين لتجنب
+                                الانتظار</p>
+                        </div>
+                        <select id="daySelector" onchange="updatePopularChart()"
+                            class="bg-brand-dark border border-white/10 text-amber-400 text-xs font-bold rounded-xl px-3 py-2 focus:outline-none">
+                            <option value="fri" data-i18n="dayFri">الجمعة (Fridays)</option>
+                            <option value="thu" data-i18n="dayThu">الخميس (Thursdays)</option>
+                            <option value="sat" data-i18n="daySat">السبت (Saturdays)</option>
+                        </select>
+                    </div>
+
+                    <!-- Interactive Bar Chart -->
+                    <div id="popularChartContainer"
+                        class="h-44 flex items-end justify-between gap-2 pt-6 pb-2 px-2 border-b border-white/10">
+                        <!-- Bars injected by JS -->
+                    </div>
+                    <div class="flex justify-between text-[11px] text-zinc-400 font-semibold mt-3 px-1" dir="ltr">
+                        <span>12p</span>
+                        <span>3p</span>
+                        <span>6p</span>
+                        <span>9p</span>
+                        <span>12a</span>
+                        <span>3a</span>
+                    </div>
+
+                    <div
+                        class="mt-6 p-3.5 rounded-2xl bg-amber-500/10 border border-amber-500/20 flex items-center gap-3">
+                        <i data-lucide="sparkles" class="w-5 h-5 text-amber-400 shrink-0"></i>
+                        <p class="text-xs text-zinc-200 leading-relaxed" data-i18n="popTip">
+                            ذروة الإقبال تكون بين الساعة 8:00 مساءً و 11:30 مساءً. يمكنك الطلب مسبقاً عبر الموقع
+                            للاستلام الفوري!
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Customer Mentions & Food Tags -->
+                <div class="lg:col-span-6 space-y-6">
+                    <span class="text-amber-400 font-bold text-sm uppercase" data-i18n="tagsSub">بماذا يشتهر تشيكن
+                        بروست؟</span>
+                    <h2 class="text-3xl font-black text-white leading-tight" data-i18n="tagsTitle">كلمات يكررها زوارنا
+                        في تقييماتهم</h2>
+                    <p class="text-zinc-400 text-sm leading-relaxed" data-i18n="tagsDesc">
+                        بناءً على تحليل 756 تقييم من زوار المطعم من أهل الأقصر والسياح من مختلف دول العالم، هذه أكثر
+                        الأطباق والمميزات إشادة:
+                    </p>
+
+                    <div class="flex flex-wrap gap-3">
+                        <div class="px-4 py-2.5 rounded-2xl bg-white/5 border border-white/10 flex items-center gap-2">
+                            <span class="text-amber-400 font-black">#</span>
+                            <span class="text-sm font-bold text-white" data-i18n="tag1">فرايد تشيكن (Fried
+                                Chicken)</span>
+                            <span
+                                class="px-2 py-0.5 rounded-full bg-amber-500/20 text-amber-400 text-xs font-black">35</span>
+                        </div>
+                        <div class="px-4 py-2.5 rounded-2xl bg-white/5 border border-white/10 flex items-center gap-2">
+                            <span class="text-amber-400 font-black">#</span>
+                            <span class="text-sm font-bold text-white" data-i18n="tag2">كول سلو (Coleslaw)</span>
+                            <span
+                                class="px-2 py-0.5 rounded-full bg-amber-500/20 text-amber-400 text-xs font-black">7</span>
+                        </div>
+                        <div class="px-4 py-2.5 rounded-2xl bg-white/5 border border-white/10 flex items-center gap-2">
+                            <span class="text-amber-400 font-black">#</span>
+                            <span class="text-sm font-bold text-white" data-i18n="tag3">دجاج مقرمش (Crispy
+                                Chicken)</span>
+                            <span
+                                class="px-2 py-0.5 rounded-full bg-amber-500/20 text-amber-400 text-xs font-black">4</span>
+                        </div>
+                        <div class="px-4 py-2.5 rounded-2xl bg-white/5 border border-white/10 flex items-center gap-2">
+                            <span class="text-amber-400 font-black">#</span>
+                            <span class="text-sm font-bold text-white" data-i18n="tag4">دجاج طري وعصيري (Juicy
+                                Chicken)</span>
+                            <span
+                                class="px-2 py-0.5 rounded-full bg-amber-500/20 text-amber-400 text-xs font-black">4</span>
+                        </div>
+                    </div>
+
+                    <!-- Quick Table Reservation Box -->
+                    <div
+                        class="glass-card p-5 rounded-2xl border-amber-500/20 flex flex-col sm:flex-row items-center justify-between gap-4">
+                        <div>
+                            <h4 class="font-bold text-white text-base" data-i18n="reserveTitle">هل تخطط لزيارتنا مع
+                                العائلة أو الأصدقاء؟</h4>
+                            <p class="text-xs text-zinc-400 mt-0.5" data-i18n="reserveSub">احجز طاولتك مجاناً أو اطلب
+                                تجهيز طلبك قبل الوصول</p>
+                        </div>
+                        <a href="#booking-section"
+                            class="w-full sm:w-auto px-5 py-3 rounded-xl bg-white text-black hover:bg-amber-400 font-extrabold text-xs sm:text-sm transition-colors shrink-0 text-center"
+                            data-i18n="reserveBtn">
+                            حجز طاولة / تجهيز طلب
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us & Quality Standards Section -->
+    <section class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+            <span class="text-amber-400 font-bold text-sm uppercase" data-i18n="whySub">معايير تشيكن بروست</span>
+            <h2 class="text-3xl font-black text-white mt-1" data-i18n="whyTitle">لماذا يفضلنا أهل الأقصر والزوار؟</h2>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="glass-card p-6 rounded-3xl text-center space-y-3">
+                <div
+                    class="w-14 h-14 rounded-2xl bg-amber-500/10 text-amber-400 flex items-center justify-center mx-auto">
+                    <i data-lucide="award" class="w-7 h-7"></i>
+                </div>
+                <h3 class="font-black text-white text-base" data-i18n="w1Title">دجاج طازج 100%</h3>
+                <p class="text-xs text-zinc-400 leading-relaxed" data-i18n="w1Desc">نستخدم أجود أنواع الدجاج الطازج
+                    يومياً مع مراقبة دقيقة لدرجات حرارة الطهي لضمان النضج الكامل.</p>
+            </div>
+            <div class="glass-card p-6 rounded-3xl text-center space-y-3">
+                <div class="w-14 h-14 rounded-2xl bg-red-500/10 text-red-400 flex items-center justify-center mx-auto">
+                    <i data-lucide="flame" class="w-7 h-7"></i>
+                </div>
+                <h3 class="font-black text-white text-base" data-i18n="w2Title">تتبيلة البروست السرية</h3>
+                <p class="text-xs text-zinc-400 leading-relaxed" data-i18n="w2Desc">مزيج متوازن من التوابل الطبيعية
+                    يمنحك قرمشة ذهبية لا تُقاوم وطراوة من الداخل.</p>
+            </div>
+            <div class="glass-card p-6 rounded-3xl text-center space-y-3">
+                <div
+                    class="w-14 h-14 rounded-2xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center mx-auto">
+                    <i data-lucide="bike" class="w-7 h-7"></i>
+                </div>
+                <h3 class="font-black text-white text-base" data-i18n="w3Title">توصيل ساخن وسريع</h3>
+                <p class="text-xs text-zinc-400 leading-relaxed" data-i18n="w3Desc">تغليف حراري يحافظ على القرمشة وسخونة
+                    الوجبة حتى باب منزلك أو فندقك في الأقصر.</p>
+            </div>
+            <div class="glass-card p-6 rounded-3xl text-center space-y-3">
+                <div
+                    class="w-14 h-14 rounded-2xl bg-blue-500/10 text-blue-400 flex items-center justify-center mx-auto">
+                    <i data-lucide="wallet" class="w-7 h-7"></i>
+                </div>
+                <h3 class="font-black text-white text-base" data-i18n="w4Title">أسعار تناسب الجميع</h3>
+                <p class="text-xs text-zinc-400 leading-relaxed" data-i18n="w4Desc">وجبات فردية وعائلية بأسعار اقتصادية
+                    تبدأ من E£ 35 وحتى بوكسات العائلة الكبيرة.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-6 mb-12">
+            <div>
+                <span class="text-amber-400 font-bold text-sm uppercase" data-i18n="revSub">تقييمات حقيقية وموثقة</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-white mt-1" data-i18n="revTitle">ماذا يقول عملاؤنا؟</h2>
+            </div>
+
+            <!-- Overall Rating Box -->
+            <div class="glass-card px-6 py-4 rounded-2xl flex items-center gap-5">
+                <div class="text-center">
+                    <span class="block text-4xl font-black text-amber-400">4.2</span>
+                    <div class="flex text-amber-400 mt-1">
+                        <i data-lucide="star" class="w-3.5 h-3.5 fill-amber-400"></i>
+                        <i data-lucide="star" class="w-3.5 h-3.5 fill-amber-400"></i>
+                        <i data-lucide="star" class="w-3.5 h-3.5 fill-amber-400"></i>
+                        <i data-lucide="star" class="w-3.5 h-3.5 fill-amber-400"></i>
+                        <i data-lucide="star-half" class="w-3.5 h-3.5 fill-amber-400"></i>
+                    </div>
+                </div>
+                <div class="h-10 w-px bg-white/10"></div>
+                <div>
+                    <p class="text-sm font-bold text-white" data-i18n="revTotal">756 تقييم على خرائط جوجل</p>
+                    <button onclick="openReviewModal()"
+                        class="mt-1 text-xs font-bold text-amber-400 hover:underline flex items-center gap-1">
+                        <i data-lucide="pen-square" class="w-3.5 h-3.5"></i>
+                        <span data-i18n="writeRevBtn">أضف تقييمك الآن</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Reviews Grid (Authentic Reviews from Data + Interactive Add) -->
+        <div id="reviewsGrid" class="grid md:grid-cols-3 gap-6">
+            <!-- Review 1 -->
+            <div class="glass-card p-6 rounded-3xl flex flex-col justify-between space-y-4">
+                <div>
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center gap-3">
+                            <div
+                                class="w-10 h-10 rounded-full bg-gradient-to-br from-amber-400 to-orange-600 text-black font-black flex items-center justify-center">
+                                G</div>
+                            <div>
+                                <h4 class="font-bold text-white text-sm">Gabriel Burriel Aparicio</h4>
+                                <span class="text-[11px] text-amber-400 font-semibold">Local Guide • 14 reviews</span>
+                            </div>
+                        </div>
+                        <span class="text-xs text-zinc-500">2 months ago</span>
+                    </div>
+                    <div class="flex text-amber-400 my-3">
+                        <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                    </div>
+                    <p class="text-zinc-300 text-sm leading-relaxed">
+                        "The experience in this restaurant has been really good. The food is very good and the service
+                        too. Omnia, Mohammed and Lobna has bring to us a very good service. We will come back!"
+                    </p>
+                </div>
+                <div class="pt-3 border-t border-white/5 flex items-center justify-between text-xs text-zinc-500">
+                    <span>Google Verified Review</span>
+                    <span class="text-emerald-400 font-semibold">★★★★★</span>
+                </div>
+            </div>
+
+            <!-- Review 2 -->
+            <div class="glass-card p-6 rounded-3xl flex flex-col justify-between space-y-4">
+                <div>
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center gap-3">
+                            <div
+                                class="w-10 h-10 rounded-full bg-gradient-to-br from-emerald-400 to-teal-600 text-black font-black flex items-center justify-center">
+                                A</div>
+                            <div>
+                                <h4 class="font-bold text-white text-sm">Amn Melo</h4>
+                                <span class="text-[11px] text-zinc-400">2 reviews • 3 photos</span>
+                            </div>
+                        </div>
+                        <span class="text-xs text-zinc-500">4 months ago</span>
+                    </div>
+                    <div class="flex text-amber-400 my-3">
+                        <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                    </div>
+                    <p class="text-zinc-300 text-sm leading-relaxed">
+                        "This fried chicken shop has extremely delicious food, very reasonable prices, very considerate
+                        service and a very nice environment. I highly recommend everyone to come and have a try."
+                    </p>
+                </div>
+                <div class="pt-3 border-t border-white/5 flex items-center justify-between text-xs text-zinc-500">
+                    <span>Google Verified Review</span>
+                    <span class="text-emerald-400 font-semibold">★★★★★</span>
+                </div>
+            </div>
+
+            <!-- Review 3 (Visitor Update / International) -->
+            <div class="glass-card p-6 rounded-3xl flex flex-col justify-between space-y-4">
+                <div>
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center gap-3">
+                            <div
+                                class="w-10 h-10 rounded-full bg-gradient-to-br from-purple-400 to-indigo-600 text-white font-black flex items-center justify-center">
+                                V</div>
+                            <div>
+                                <h4 class="font-bold text-white text-sm" data-i18n="rev3Name">زائر دولي (Luxor Visitor)
+                                </h4>
+                                <span class="text-[11px] text-amber-400 font-semibold" data-i18n="rev3Tag">تحديث الزوار
+                                    • 6 days ago</span>
+                            </div>
+                        </div>
+                        <span class="text-xs text-zinc-500">6 days ago</span>
+                    </div>
+                    <div class="flex text-amber-400 my-3">
+                        <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                    </div>
+                    <p class="text-zinc-300 text-sm leading-relaxed">
+                        "不错好吃 (لذيذ جداً وممتاز!) — وجبة الدجاج المقلي مع المشروبات رائعة والخدمة سريعة جداً بالقرب من
+                        محطة الأقصر."
+                    </p>
+                </div>
+                <div class="pt-3 border-t border-white/5 flex items-center justify-between text-xs text-zinc-500">
+                    <span data-i18n="qualityPromise">نلتزم بأعلى معايير الطهي الكامل والجودة</span>
+                    <span class="text-emerald-400 font-semibold">★★★★★</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Interactive Google Maps Section -->
+    <section id="location" class="py-20 bg-brand-surface border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-8 items-stretch">
+                <!-- Location Details -->
+                <div class="lg:col-span-5 glass-card p-6 sm:p-8 rounded-3xl flex flex-col justify-between space-y-6">
+                    <div>
+                        <span class="text-amber-400 font-bold text-sm uppercase" data-i18n="locSub">تفضل بزيارتنا</span>
+                        <h2 class="text-3xl font-black text-white mt-1" data-i18n="locTitle">موقعنا في قلب الأقصر</h2>
+                        <p class="text-zinc-400 text-sm mt-2 leading-relaxed" data-i18n="locDesc">
+                            موقع استراتيجي متميز في منطقة المحطة بمدينة الأقصر، يسهل الوصول إليه في أي وقت.
+                        </p>
+
+                        <div class="space-y-4 mt-6">
+                            <div class="flex items-start gap-3">
+                                <i data-lucide="map-pin" class="w-5 h-5 text-amber-400 shrink-0 mt-0.5"></i>
+                                <div>
+                                    <p class="text-sm font-bold text-white" data-i18n="infoAddrVal">المحطة، مدينة
+                                        الأقصر، محافظة الأقصر 85951</p>
+                                    <p class="text-xs text-zinc-400 mt-0.5">Al Mahata, Luxor City, Luxor Governorate
+                                        85951</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center gap-3">
+                                <i data-lucide="compass" class="w-5 h-5 text-amber-400 shrink-0"></i>
+                                <div class="flex items-center gap-2">
+                                    <span class="text-sm font-bold text-white">Plus Code: MJWV+RC Luxor</span>
+                                    <button onclick="copyText('MJWV+RC Luxor')"
+                                        class="p-1.5 rounded-lg bg-white/5 hover:bg-white/10 text-amber-400"
+                                        title="Copy Plus Code">
+                                        <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center gap-3">
+                                <i data-lucide="phone-call" class="w-5 h-5 text-amber-400 shrink-0"></i>
+                                <a href="tel:01003877136" class="text-sm font-bold text-white hover:text-amber-400"
+                                    dir="ltr">010 03877136</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-3 pt-4">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Chicken+Broast+Al+Mahata+Luxor+MJWV%2BRC"
+                            target="_blank" rel="noopener noreferrer"
+                            class="px-4 py-3.5 rounded-2xl bg-amber-500 hover:bg-amber-400 text-black font-black text-xs sm:text-sm flex items-center justify-center gap-2 transition-all">
+                            <i data-lucide="navigation" class="w-4 h-4"></i>
+                            <span data-i18n="openMaps">افتح في خرائط جوجل</span>
+                        </a>
+                        <button onclick="shareRestaurant()"
+                            class="px-4 py-3.5 rounded-2xl bg-white/5 hover:bg-white/10 border border-white/10 text-white font-bold text-xs sm:text-sm flex items-center justify-center gap-2 transition-all">
+                            <i data-lucide="share-2" class="w-4 h-4 text-amber-400"></i>
+                            <span data-i18n="shareBtn">مشاركة الموقع</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Interactive Embedded Map -->
+                <div
+                    class="lg:col-span-7 rounded-3xl overflow-hidden border border-white/10 min-h-[360px] relative bg-brand-card">
+                    <iframe title="Chicken Broast Luxor Map"
+                        src="https://maps.google.com/maps?q=Al%20Mahata,%20Luxor%20City,%20Luxor%20Governorate%2085951&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                        class="w-full h-full min-h-[360px] border-0 filter contrast-110" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-dark border-t border-white/10 py-12">
+        <div
+            class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="flex items-center gap-3">
+                <div
+                    class="w-10 h-10 rounded-xl bg-amber-500 flex items-center justify-center text-black font-black text-lg">
+                    CB</div>
+                <div>
+                    <p class="font-black text-white">Chicken Broast | تشيكن بروست</p>
+                    <p class="text-xs text-zinc-400" data-i18n="footerTag">المحطة، مدينة الأقصر • مفتوح يومياً حتى 3:00
+                        ص</p>
+                </div>
+            </div>
+            <p class="text-xs text-zinc-500" data-i18n="footerCopy">© 2026 Chicken Broast Luxor. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <!-- Slide-Over Order Cart Drawer -->
+    <div id="cartDrawer" class="fixed inset-0 z-50 hidden">
+        <div onclick="toggleCart(false)" class="absolute inset-0 bg-black/75 backdrop-blur-sm"></div>
+        <div
+            class="absolute top-0 bottom-0 end-0 w-full max-w-md bg-brand-surface border-s border-white/10 flex flex-col shadow-2xl">
+            <!-- Cart Header -->
+            <div class="p-6 border-b border-white/10 flex items-center justify-between">
+                <div class="flex items-center gap-2.5">
+                    <i data-lucide="shopping-bag" class="w-5 h-5 text-amber-400"></i>
+                    <h3 class="text-lg font-black text-white" data-i18n="cartTitle">سلة طلباتك</h3>
+                </div>
+                <button onclick="toggleCart(false)"
+                    class="p-2 rounded-xl bg-white/5 hover:bg-white/10 text-zinc-400 hover:text-white">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+
+            <!-- Cart Items List -->
+            <div id="cartItemsContainer" class="flex-1 overflow-y-auto p-6 space-y-4">
+                <!-- Dynamic cart items -->
+            </div>
+
+            <!-- Order Checkout Form -->
+            <div class="p-6 border-t border-white/10 bg-brand-dark space-y-4">
+                <!-- Order Type Selector -->
+                <div class="grid grid-cols-3 gap-2">
+                    <button type="button" onclick="setOrderType('delivery')" id="type-delivery"
+                        class="order-type-btn py-2 px-2 rounded-xl bg-amber-500 text-black font-extrabold text-xs text-center"
+                        data-i18n="typeDelivery">توصيل</button>
+                    <button type="button" onclick="setOrderType('takeaway')" id="type-takeaway"
+                        class="order-type-btn py-2 px-2 rounded-xl bg-white/5 text-zinc-300 font-bold text-xs text-center"
+                        data-i18n="typeTakeaway">تيك أواي</button>
+                    <button type="button" onclick="setOrderType('dinein')" id="type-dinein"
+                        class="order-type-btn py-2 px-2 rounded-xl bg-white/5 text-zinc-300 font-bold text-xs text-center"
+                        data-i18n="typeDinein">صالة</button>
+                </div>
+
+                <input type="text" id="customerName" placeholder="الاسم الكريم / Your Name"
+                    class="w-full px-4 py-2.5 rounded-xl bg-white/5 border border-white/10 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-amber-500">
+                <input type="text" id="customerAddress" placeholder="العنوان في الأقصر أو رقم الطاولة"
+                    class="w-full px-4 py-2.5 rounded-xl bg-white/5 border border-white/10 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-amber-500">
+
+                <div class="flex items-center justify-between text-base font-black text-white pt-1">
+                    <span data-i18n="totalLabel">الإجمالي:</span>
+                    <span id="cartTotalDisplay" class="text-amber-400">E£ 0</span>
+                </div>
+
+                <button onclick="checkoutWhatsApp()"
+                    class="w-full py-3.5 rounded-2xl bg-emerald-500 hover:bg-emerald-400 text-black font-black text-sm flex items-center justify-center gap-2 shadow-lg shadow-emerald-500/20 transition-all">
+                    <i data-lucide="send" class="w-4 h-4"></i>
+                    <span data-i18n="whatsappOrderBtn">إرسال الطلب عبر واتساب المطعم</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Table Booking / Pre-order Modal -->
+    <div id="bookingModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
+        <div onclick="closeBookingModal()" class="absolute inset-0 bg-black/80 backdrop-blur-sm"></div>
+        <div class="relative w-full max-w-md glass-card p-6 sm:p-8 rounded-3xl border border-white/10 space-y-5">
+            <div class="flex items-center justify-between">
+                <h3 class="text-xl font-black text-white" data-i18n="modalBookTitle">حجز طاولة في المطعم</h3>
+                <button onclick="closeBookingModal()"
+                    class="p-2 rounded-xl bg-white/5 text-zinc-400 hover:text-white"><i data-lucide="x"
+                        class="w-5 h-5"></i></button>
+            </div>
+            <div class="space-y-3">
+                <input type="text" id="bookName" placeholder="الاسم بالكامل"
+                    class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-sm text-white">
+                <input type="tel" id="bookPhone" placeholder="رقم الهاتف (010...)"
+                    class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-sm text-white">
+                <div class="grid grid-cols-2 gap-3">
+                    <input type="number" id="bookGuests" min="1" max="20" value="4" placeholder="عدد الأفراد"
+                        class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-sm text-white">
+                    <input type="time" id="bookTime" value="21:00"
+                        class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-sm text-white">
+                </div>
+            </div>
+            <button onclick="submitBooking()"
+                class="w-full py-3.5 rounded-2xl bg-amber-500 hover:bg-amber-400 text-black font-black text-sm"
+                data-i18n="confirmBookBtn">تأكيد الحجز عبر واتساب</button>
+        </div>
+    </div>
+
+    <!-- Write Review Modal -->
+    <div id="reviewModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
+        <div onclick="closeReviewModal()" class="absolute inset-0 bg-black/80 backdrop-blur-sm"></div>
+        <div class="relative w-full max-w-md glass-card p-6 sm:p-8 rounded-3xl border border-white/10 space-y-5">
+            <div class="flex items-center justify-between">
+                <h3 class="text-xl font-black text-white" data-i18n="writeRevBtn">أضف تقييمك الآن</h3>
+                <button onclick="closeReviewModal()" class="p-2 rounded-xl bg-white/5 text-zinc-400 hover:text-white"><i
+                        data-lucide="x" class="w-5 h-5"></i></button>
+            </div>
+            <div class="space-y-3">
+                <input type="text" id="revAuthor" placeholder="اسمك / Your Name"
+                    class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-sm text-white">
+                <select id="revStars"
+                    class="w-full px-4 py-3 rounded-xl bg-brand-dark border border-white/10 text-sm text-amber-400 font-bold">
+                    <option value="5">★★★★★ (5/5 ممتاز)</option>
+                    <option value="4">★★★★☆ (4/5 جيد جداً)</option>
+                    <option value="3">★★★☆☆ (3/5 جيد)</option>
+                </select>
+                <textarea id="revText" rows="3" placeholder="شاركنا تجربتك مع تشيكن بروست..."
+                    class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-sm text-white"></textarea>
+            </div>
+            <button onclick="submitNewReview()"
+                class="w-full py-3.5 rounded-2xl bg-amber-500 hover:bg-amber-400 text-black font-black text-sm"
+                data-i18n="submitRevBtn">نشر التقييم</button>
+        </div>
+    </div>
+
+    <!-- Custom Toast Notification (No alert() used!) -->
+    <div id="toastBox" class="fixed bottom-6 start-1/2 -translate-x-1/2 z-50 hidden">
+        <div
+            class="px-5 py-3 rounded-2xl bg-zinc-900 border border-amber-500/40 text-white text-xs sm:text-sm font-bold shadow-2xl flex items-center gap-2.5">
+            <i data-lucide="check-circle" class="w-4 h-4 text-amber-400"></i>
+            <span id="toastMessage">تم النسخ بنجاح</span>
+        </div>
+    </div>
+
+    <script>
+        // --- State Management ---
+        let currentLang = 'ar';
+        let currentCategory = 'all';
+        let orderType = 'delivery';
+        let selectedZone = 'family';
+        let selectedGuestsCount = 4;
+        let cart = [];
+
+        // Expanded Menu Data (14 Items across 5 categories)
+        const menuItems = [
+            {
+                id: 1,
+                category: 'broast',
+                popular: true,
+                price: 165,
+                nameAr: 'وجبة دجاج مقلي مع مشروبات (الأكثر طلباً)',
+                nameEn: 'Fried Chicken Meal with Drinks',
+                descAr: '3 قطع دجاج بروست مقرمش الذهبي + بطاطس محمرة + كول سلو + خبز + مشروب غازي بارد.',
+                descEn: '3 pcs signature crispy broasted chicken + golden fries + coleslaw + bun + chilled soft drink.',
+                img: 'https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?auto=format&fit=crop&w=600&q=80'
+            },
+            {
+                id: 2,
+                category: 'family',
+                popular: true,
+                price: 240,
+                nameAr: 'سيت العشاء الملكي (Dinner Set)',
+                nameEn: 'Deluxe Dinner Set Meal',
+                descAr: '4 قطع دجاج مقرمش طازج + أرز ريزو مبهر + سلطة كول سلو + ثومية + 2 مشروب.',
+                descEn: '4 pcs juicy crispy chicken + spiced rizo rice + creamy coleslaw + garlic dip + 2 drinks.',
+                img: 'https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=600&q=80'
+            },
+            {
+                id: 3,
+                category: 'sandwiches',
+                popular: true,
+                price: 110,
+                nameAr: 'ساندوتش سوبريم بروست كرانشي',
+                nameEn: 'Supreme Crunchy Chicken Sandwich',
+                descAr: 'صدر دجاج مقرمش متبل، شريحة جبن شيدر ذائبة، خس طازج، وصوص البروست الخاص.',
+                descEn: 'Crispy seasoned chicken breast, melted cheddar cheese, crisp lettuce, and signature sauce.',
+                img: 'https://images.unsplash.com/photo-1606755962773-d324e0a13086?auto=format&fit=crop&w=600&q=80'
+            },
+            {
+                id: 4,
+                category: 'broast',
+                popular: false,
+                price: 195,
+                nameAr: 'وجبة سوبر كرانشي 4 قطع',
+                nameEn: '4 Pcs Super Crispy Broast',
+                descAr: '4 قطع دجاج طازج مطهو بعناية فائقة لضمان النضج الكامل والقرمشة المثالية مع البطاطس.',
+                descEn: '4 pcs fresh chicken cooked to golden perfection with fries, garlic sauce, and bun.',
+                img: 'https://images.unsplash.com/photo-1569058242253-92a9c755a0ec?auto=format&fit=crop&w=600&q=80'
+            },
+            {
+                id: 5,
+                category: 'family',
+                popular: true,
+                price: 390,
+                nameAr: 'بوكس العائلة الكبير (8 قطع)',
+                nameEn: 'Family Feast Box (8 Pcs)',
+                descAr: '8 قطع دجاج بروست + 2 بطاطس عائلي + 2 كول سلو كبير + 4 خبز + لتر مشروب غازي.',
+                descEn: '8 pcs broasted chicken + 2 large fries + 2 large coleslaw + 4 buns + 1L soft drink.',
+                img: 'https://images.unsplash.com/photo-1513639776629-7b61b0ac49cb?auto=format&fit=crop&w=600&q=80'
+            },
+            {
+                id: 6,
+                category: 'sides',
+                popular: false,
+                price: 35,
+                nameAr: 'سلطة كول سلو طازجة',
+                nameEn: 'Creamy Fresh Coleslaw',
+                descAr: 'سلطة الكرنب والجزر الطازجة بالمايونيز الكريمي، الأكثر إشادة في تقييمات زوارنا.',
+                descEn: 'Fresh shredded cabbage and carrots in our signature creamy dressing.',
+                img: 'https://images.unsplash.com/photo-1625938145744-e380515399bf?auto=format&fit=crop&w=600&q=80'
+            },
+            {
+                id: 7,
+                category: 'broast',
+                popular: false,
+                price: 120,
+                nameAr: 'وجبة سناكس بروست (قطعتين)',
+                nameEn: '2 Pcs Snack Broast Meal',
+                descAr: 'قطعتين دجاج بروست مقرمش + بطاطس محمرة + خبز طازج + صوص ثومية.',
+                descEn: '2 pcs crispy broasted chicken + golden fries + fresh bun + garlic sauce.',
+                img: 'https://images.unsplash.com/photo-1562967916-eb82221dfb92?auto=format&fit=crop&w=600&q=80'
+            },
+            {
+                id: 8,
+                category: 'sandwiches',
+                popular: false,
+                price: 125,
+                nameAr: 'ساندوتش زينجر سبايسي فاير',
+                nameEn: 'Spicy Zinger Fire Sandwich',
+                descAr: 'شريحة صدور دجاج حارة مقرمشة مع هالبينو، جبن شيدر، خس، وصوص الديناميت الحار.',
+                descEn: 'Spicy crispy chicken fillet with jalapenos, cheddar cheese, lettuce, and dynamite sauce.',
+                img: 'https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=600&q=80'
+            },
+            {
+                id: 9,
+                category: 'sandwiches',
+                popular: false,
+                price: 105,
+                nameAr: 'تورتيلا راب تشيكن كريسبي',
+                nameEn: 'Crispy Chicken Tortilla Wrap',
+                descAr: 'قطع دجاج ستربس مقرمشة ملفوفة في خبز التورتيلا المحمص مع صوص الرانش والخس.',
+                descEn: 'Crispy chicken strips wrapped in toasted tortilla with creamy ranch and lettuce.',
+                img: 'https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=600&q=80'
+            },
+            {
+                id: 10,
+                category: 'rizo',
+                popular: true,
+                price: 95,
+                nameAr: 'طبق ريزو تشيكن بروست المميز',
+                nameEn: 'Signature Chicken Broast Rizo',
+                descAr: 'أرز مصري متبل بالخلطة السرية مغطى بقطع الدجاج المقرمش وصوص الباربكيو المدخن.',
+                descEn: 'Spiced signature rice topped with crispy chicken chunks and smoky BBQ sauce.',
+                img: 'https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=600&q=80'
+            },
+            {
+                id: 11,
+                category: 'rizo',
+                popular: false,
+                price: 155,
+                nameAr: 'وجبة تشيكن ستربس (5 قطع)',
+                nameEn: '5 Pcs Crispy Chicken Strips Meal',
+                descAr: '5 أصابع فيليه دجاج مقرمشة ذهبية + بطاطس + كول سلو + صوص شيدر + مشروب.',
+                descEn: '5 golden crispy chicken fillet strips + fries + coleslaw + cheddar dip + drink.',
+                img: 'https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=600&q=80'
+            },
+            {
+                id: 12,
+                category: 'sides',
+                popular: false,
+                price: 55,
+                nameAr: 'بطاطس كريسبي بالجبن الشيدر',
+                nameEn: 'Loaded Cheddar Crispy Fries',
+                descAr: 'بطاطس مقرمشة مغطاة بصوص الجبن الشيدر الدافئ ورشة بهارات البروست.',
+                descEn: 'Golden fries smothered in warm cheddar cheese sauce and broast seasoning.',
+                img: 'https://images.unsplash.com/photo-1585109649139-366815a0d713?auto=format&fit=crop&w=600&q=80'
+            },
+            {
+                id: 13,
+                category: 'family',
+                popular: true,
+                price: 490,
+                nameAr: 'عرض بوكس اللمة الملكي (12 قطعة)',
+                nameEn: 'Royal Gathering Box Offer (12 Pcs)',
+                descAr: 'عرض خاص: 12 قطعة بروست + 3 بطاطس عائلي + 3 كول سلو + 6 خبز + ثومية + لتر بيبسي.',
+                descEn: 'Special Offer: 12 pcs broast + 3 large fries + 3 coleslaw + 6 buns + garlic + 1L Pepsi.',
+                img: 'https://images.unsplash.com/photo-1513639776629-7b61b0ac49cb?auto=format&fit=crop&w=600&q=80'
+            },
+            {
+                id: 14,
+                category: 'sandwiches',
+                popular: true,
+                price: 215,
+                nameAr: 'عرض كومبو الساندوتش المزدوج (Duo)',
+                nameEn: 'Duo Sandwich Combo Offer',
+                descAr: 'عرض خاص: 2 ساندوتش سوبريم كرانشي + 2 بطاطس محمرة + 2 كول سلو + 2 مشروب.',
+                descEn: 'Special Offer: 2 Supreme Crunchy sandwiches + 2 fries + 2 coleslaw + 2 drinks.',
+                img: 'https://images.unsplash.com/photo-1606755962773-d324e0a13086?auto=format&fit=crop&w=600&q=80'
+            }
+        ];
+
+        // Translations Dictionary
+        const translations = {
+            ar: {
+                topStatus: 'مفتوح الآن • يغلق الساعة 3:00 صباحاً',
+                topLocation: 'المحطة، مدينة الأقصر',
+                priceRange: 'E£ 1 – 400 / للشخص',
+                brandSub: 'تشيكن بروست • الأقصر',
+                navHome: 'الرئيسية',
+                navOffers: 'عروض التوفير',
+                navMenu: 'قائمة الطعام',
+                navBooking: 'حجز طاولة',
+                navHighlights: 'الأكثر طلباً',
+                navReviews: 'آراء الزوار (756)',
+                navLocation: 'الموقع والخريطة',
+                bookTableNav: 'احجز طاولتك',
+                cartBtn: 'سلة الطلبات',
+                heroBadge: 'أكثر من 756 تقييم حقيقي في قلب الأقصر',
+                heroTitle1: 'تجربة البروست الذهبي',
+                heroTitle2: 'الأكثر قرمشة في الأقصر',
+                heroDesc: 'استمتع بأشهى وجبات الدجاج المقرمش الطازج، التتبيلة السرية الغنية، والخدمة السريعة حتى الساعة 3 صباحاً. متوفر للصالة، التيك أواي، والتوصيل السريع لجميع أنحاء الأقصر.',
+                srvDineIn: 'صالة طعام (Dine-in)',
+                srvTakeaway: 'استلام من الفرع (Takeaway)',
+                srvDelivery: 'توصيل سريع (Delivery)',
+                ctaOrder: 'اطلب وجبتك الآن',
+                ctaBookHero: 'احجز طاولتك',
+                ctaDirections: 'الاتجاهات للمطعم',
+                heroImgBadge: 'الأكثر مبيعاً: وجبة البروست الكاملة',
+                heroCardLabel: 'عرض العشاء المميز (Dinner Set)',
+                heroCardTitle: 'وجبة دجاج مقرمش + مشروبات',
+                addBtn: '+ أضف',
+                infoAddrLabel: 'العنوان',
+                infoAddrVal: 'المحطة، مدينة الأقصر، محافظة الأقصر 85951',
+                infoHoursLabel: 'ساعات العمل',
+                infoHoursVal: 'مفتوح الآن • حتى 3:00 ص',
+                infoHoursSub: 'يومياً لخدمة الغداء والعشاء المتأخر',
+                infoPhoneLabel: 'الخط الساخن والطلبات',
+                callNow: 'اتصال مباشر',
+                copyNum: 'نسخ الرقم',
+                infoLiveLabel: 'حالة الزحام الآن',
+                liveBadge: 'مباشر',
+                infoLiveVal: 'مزدحم قليلاً (A little busy)',
+                offersBadge: 'عروض حصرية لفترة محدودة',
+                offersTitle: 'باقات التوفير والولائم',
+                offersSub: 'خصومات تصل إلى 20% عند الطلب المباشر من الموقع',
+                offer1Tag: 'الأوفر للعائلات',
+                offer1Title: 'بوكس اللمة الملكي (12 قطعة)',
+                offer1Desc: '12 قطعة بروست مقرمش + 3 بطاطس عائلي + 3 كول سلو + 6 خبز + ثومية + لتر بيبسي.',
+                offer2Tag: 'عرض الأصحاب',
+                offer2Title: 'كومبو الساندوتش المزدوج (Duo)',
+                offer2Desc: '2 ساندوتش سوبريم كرانشي كبير + 2 بطاطس محمرة + 2 كول سلو + 2 مشروب غازي.',
+                grabOfferBtn: 'اطلب العرض الآن',
+                menuSub: 'قائمة الطعام الفاخرة',
+                menuTitle: 'اختر وجبتك المفضلة',
+                menuDesc: 'متوسط السعر للشخص E£ 1 – 400 • جميع الوجبات تُحضر طازجة عند الطلب',
+                catAll: 'الكل (14)',
+                catBroast: 'وجبات البروست',
+                catSandwiches: 'ساندوتشات الدجاج',
+                catRizo: 'ريزو وستربس',
+                catFamily: 'وجبات العشاء والعائلة',
+                catSides: 'مقبلات ومشروبات',
+                bookBadge: 'حجز فوري ومجاني • صالة مكيفة',
+                bookSecTitle: 'احجز طاولتك واستمتع بأجواء مميزة',
+                bookSecDesc: 'سواء كنت تخطط لعشاء عائلي، تجمع مع الأصدقاء، أو وجبة سريعة بعد جولة سياحية في الأقصر، نضمن لك طاولة جاهزة وخدمة راقية بدون أي انتظار.',
+                feat1Title: 'جلسات عائلية وأفراد',
+                feat1Desc: 'طاولات مريحة تتسع من فردين حتى 16 فرداً',
+                feat2Title: 'متاح حتى الساعة 3:00 صباحاً',
+                feat2Desc: 'استقبال الحجوزات طوال اليوم والسهرة',
+                feat3Title: 'إمكانية تجهيز الطعام مسبقاً',
+                feat3Desc: 'اطلب وجباتك لتصل ساخنة فور جلوسك',
+                formBookHeader: 'بيانات حجز الطاولة',
+                instantConfirm: 'تأكيد فوري',
+                zoneLabel: 'اختر منطقة الجلوس المفضلة:',
+                zoneFamily: 'صالة العائلات',
+                zoneMain: 'الصالة الرئيسية',
+                zoneWindow: 'بجوار الواجهة',
+                guestsLabel: 'عدد الضيوف:',
+                resNameLabel: 'الاسم بالكامل *',
+                resPhoneLabel: 'رقم الموبايل *',
+                resDateLabel: 'التاريخ *',
+                resTimeLabel: 'الوقت *',
+                resOccasionLabel: 'المناسبة',
+                occCasual: 'وجبة عادية',
+                occFamily: 'تجمع عائلي',
+                occBirthday: 'عيد ميلاد',
+                occTour: 'مجموعة سياحية',
+                includeCartCheck: 'إرفاق وجبات سلة الطلبات الحالية مع الحجز لتجهيزها مسبقاً',
+                submitFullBookBtn: 'تأكيد حجز الطاولة الآن عبر واتساب',
+                whySub: 'معايير تشيكن بروست',
+                whyTitle: 'لماذا يفضلنا أهل الأقصر والزوار؟',
+                w1Title: 'دجاج طازج 100%',
+                w1Desc: 'نستخدم أجود أنواع الدجاج الطازج يومياً مع مراقبة دقيقة لدرجات حرارة الطهي لضمان النضج الكامل.',
+                w2Title: 'تتبيلة البروست السرية',
+                w2Desc: 'مزيج متوازن من التوابل الطبيعية يمنحك قرمشة ذهبية لا تُقاوم وطراوة من الداخل.',
+                w3Title: 'توصيل ساخن وسريع',
+                w3Desc: 'تغليف حراري يحافظ على القرمشة وسخونة الوجبة حتى باب منزلك أو فندقك في الأقصر.',
+                w4Title: 'أسعار تناسب الجميع',
+                w4Desc: 'وجبات فردية وعائلية بأسعار اقتصادية تبدأ من E£ 35 وحتى بوكسات العائلة الكبيرة.',
+                popTitle: 'أوقات الذروة والإقبال',
+                popSub: 'خطط لزيارتك أو اطلب أونلاين لتجنب الانتظار',
+                dayFri: 'الجمعة (Fridays)',
+                dayThu: 'الخميس (Thursdays)',
+                daySat: 'السبت (Saturdays)',
+                popTip: 'ذروة الإقبال تكون بين الساعة 8:00 مساءً و 11:30 مساءً. يمكنك الطلب مسبقاً عبر الموقع للاستلام الفوري!',
+                tagsSub: 'بماذا يشتهر تشيكن بروست؟',
+                tagsTitle: 'كلمات يكررها زوارنا في تقييماتهم',
+                tagsDesc: 'بناءً على تحليل 756 تقييم من زوار المطعم من أهل الأقصر والسياح من مختلف دول العالم، هذه أكثر الأطباق والمميزات إشادة:',
+                tag1: 'فرايد تشيكن (Fried Chicken)',
+                tag2: 'كول سلو (Coleslaw)',
+                tag3: 'دجاج مقرمش (Crispy Chicken)',
+                tag4: 'دجاج طري وعصيري (Juicy Chicken)',
+                reserveTitle: 'هل تخطط لزيارتنا مع العائلة أو الأصدقاء؟',
+                reserveSub: 'احجز طاولتك مجاناً أو اطلب تجهيز طلبك قبل الوصول',
+                reserveBtn: 'حجز طاولة / تجهيز طلب',
+                revSub: 'تقييمات حقيقية وموثقة',
+                revTitle: 'ماذا يقول عملاؤنا؟',
+                revTotal: '756 تقييم على خرائط جوجل',
+                writeRevBtn: 'أضف تقييمك الآن',
+                rev3Name: 'زائر دولي (Luxor Visitor)',
+                rev3Tag: 'تحديث الزوار • 6 days ago',
+                qualityPromise: 'نلتزم بأعلى معايير الطهي الكامل والجودة',
+                locSub: 'تفضل بزيارتنا',
+                locTitle: 'موقعنا في قلب الأقصر',
+                locDesc: 'موقع استراتيجي متميز في منطقة المحطة بمدينة الأقصر، يسهل الوصول إليه في أي وقت.',
+                openMaps: 'افتح في خرائط جوجل',
+                shareBtn: 'مشاركة الموقع',
+                footerTag: 'المحطة، مدينة الأقصر • مفتوح يومياً حتى 3:00 ص',
+                footerCopy: '© 2026 Chicken Broast Luxor. جميع الحقوق محفوظة.',
+                cartTitle: 'سلة طلباتك',
+                typeDelivery: 'توصيل',
+                typeTakeaway: 'تيك أواي',
+                typeDinein: 'صالة',
+                totalLabel: 'الإجمالي:',
+                whatsappOrderBtn: 'إرسال الطلب عبر واتساب المطعم',
+                modalBookTitle: 'حجز طاولة في المطعم',
+                confirmBookBtn: 'تأكيد الحجز عبر واتساب',
+                submitRevBtn: 'نشر التقييم',
+                emptyCart: 'سلة الطلبات فارغة حالياً. أضف وجبتك المفضلة من القائمة!',
+                popularTag: 'الأكثر طلباً'
+            },
+            en: {
+                topStatus: 'Open Now • Closes at 3:00 AM',
+                topLocation: 'Al Mahata, Luxor City',
+                priceRange: 'E£ 1 – 400 / person',
+                brandSub: 'Chicken Broast • Luxor',
+                navHome: 'Home',
+                navOffers: 'Hot Offers',
+                navMenu: 'Menu',
+                navBooking: 'Book Table',
+                navHighlights: 'Highlights',
+                navReviews: 'Reviews (756)',
+                navLocation: 'Location & Map',
+                bookTableNav: 'Book a Table',
+                cartBtn: 'Order Cart',
+                heroBadge: '4.2★ Rated by 756+ Diners in Luxor',
+                heroTitle1: 'Golden Crispy Broast',
+                heroTitle2: 'Perfected in Luxor',
+                heroDesc: 'Savor freshly cooked golden crispy chicken, our signature secret seasoning, and fast service open late until 3:00 AM. Available for Dine-in, Takeaway, and Delivery.',
+                srvDineIn: 'Dine-in Available',
+                srvTakeaway: 'Fast Takeaway',
+                srvDelivery: 'Home Delivery',
+                ctaOrder: 'Order Your Meal Now',
+                ctaBookHero: 'Book a Table',
+                ctaDirections: 'Get Directions',
+                heroImgBadge: 'Best Seller: Fried Chicken Meal',
+                heroCardLabel: 'Featured Dinner Set',
+                heroCardTitle: 'Fried Chicken Meal with Drinks',
+                addBtn: '+ Add',
+                infoAddrLabel: 'Address',
+                infoAddrVal: 'Al Mahata, Luxor City, Luxor Governorate 85951',
+                infoHoursLabel: 'Opening Hours',
+                infoHoursVal: 'Open Now • Until 3:00 AM',
+                infoHoursSub: 'Daily lunch & late-night dinner service',
+                infoPhoneLabel: 'Order Hotline',
+                callNow: 'Call Now',
+                copyNum: 'Copy Number',
+                infoLiveLabel: 'Live Crowd Status',
+                liveBadge: 'LIVE',
+                infoLiveVal: 'A little busy right now',
+                offersBadge: 'Limited Time Exclusive Deals',
+                offersTitle: 'Value Combos & Feasts',
+                offersSub: 'Save up to 20% when ordering directly through our website',
+                offer1Tag: 'Best Family Value',
+                offer1Title: 'Royal Gathering Box (12 Pcs)',
+                offer1Desc: '12 pcs crispy broast + 3 large fries + 3 coleslaw + 6 buns + garlic dip + 1L Pepsi.',
+                offer2Tag: 'Duo Combo Deal',
+                offer2Title: 'Double Crunch Sandwich Combo',
+                offer2Desc: '2 Supreme Crunchy sandwiches + 2 golden fries + 2 coleslaw + 2 soft drinks.',
+                grabOfferBtn: 'Claim Offer Now',
+                menuSub: 'Signature Menu',
+                menuTitle: 'Choose Your Favorite Meal',
+                menuDesc: 'Average price E£ 1 – 400 per person • Cooked fresh to order',
+                catAll: 'All Items (14)',
+                catBroast: 'Broast Meals',
+                catSandwiches: 'Chicken Sandwiches',
+                catRizo: 'Rizo & Strips',
+                catFamily: 'Dinner Sets & Family',
+                catSides: 'Sides & Drinks',
+                bookBadge: 'Free Instant Reservation • AC Dining Hall',
+                bookSecTitle: 'Reserve Your Table & Enjoy Great Vibes',
+                bookSecDesc: 'Whether planning a family dinner, gathering with friends, or a meal after touring Luxor temples, we guarantee your table is ready with zero wait time.',
+                feat1Title: 'Family & Group Seating',
+                feat1Desc: 'Comfortable tables accommodating 2 up to 16 guests',
+                feat2Title: 'Open Late Till 3:00 AM',
+                feat2Desc: 'Reservations accepted all day and late night',
+                feat3Title: 'Pre-Order Your Food',
+                feat3Desc: 'Have your crispy chicken served hot upon arrival',
+                formBookHeader: 'Table Reservation Details',
+                instantConfirm: 'Instant Confirmation',
+                zoneLabel: 'Preferred Seating Area:',
+                zoneFamily: 'Family Hall',
+                zoneMain: 'Main Dining',
+                zoneWindow: 'Window View',
+                guestsLabel: 'Number of Guests:',
+                resNameLabel: 'Full Name *',
+                resPhoneLabel: 'Mobile Number *',
+                resDateLabel: 'Date *',
+                resTimeLabel: 'Time *',
+                resOccasionLabel: 'Occasion',
+                occCasual: 'Casual Dining',
+                occFamily: 'Family Gathering',
+                occBirthday: 'Birthday Celebration',
+                occTour: 'Tour Group',
+                includeCartCheck: 'Attach current cart items to pre-order food for my table',
+                submitFullBookBtn: 'Confirm Table Reservation via WhatsApp',
+                whySub: 'Chicken Broast Standards',
+                whyTitle: 'Why Locals & Travelers Choose Us',
+                w1Title: '100% Fresh Chicken',
+                w1Desc: 'We source fresh daily poultry with strict temperature control to guarantee thorough, juicy cooking.',
+                w2Title: 'Secret Crispy Seasoning',
+                w2Desc: 'A balanced blend of natural spices giving an irresistible golden crunch on the outside.',
+                w3Title: 'Hot & Fast Delivery',
+                w3Desc: 'Thermal packaging keeps your meal piping hot and crispy right to your door or Luxor hotel.',
+                w4Title: 'Value For Money',
+                w4Desc: 'Individual and family feasts starting from E£ 35 up to mega family boxes.',
+                popTitle: 'Popular Times & Crowd',
+                popSub: 'Plan your visit or pre-order online to skip the wait',
+                dayFri: 'Fridays',
+                dayThu: 'Thursdays',
+                daySat: 'Saturdays',
+                popTip: 'Peak hours are usually between 8:00 PM and 11:30 PM. Order ahead via our website for instant pickup!',
+                tagsSub: 'What We Are Famous For',
+                tagsTitle: 'Top Highlights Mentioned by Guests',
+                tagsDesc: 'Based on 756 authentic reviews from Luxor locals and international travelers, here are our highest-praised highlights:',
+                tag1: 'Fried Chicken',
+                tag2: 'Coleslaw',
+                tag3: 'Crispy Chicken',
+                tag4: 'Juicy Chicken',
+                reserveTitle: 'Planning a visit with family or friends?',
+                reserveSub: 'Reserve a table for free or schedule your order ahead',
+                reserveBtn: 'Book Table / Pre-Order',
+                revSub: 'Verified Guest Feedback',
+                revTitle: 'What Our Customers Say',
+                revTotal: '756 Reviews on Google Maps',
+                writeRevBtn: 'Write a Review',
+                rev3Name: 'International Visitor',
+                rev3Tag: 'Visitor Update • 6 days ago',
+                qualityPromise: 'Committed to thorough cooking & highest hygiene standards',
+                locSub: 'Visit Us Today',
+                locTitle: 'Located in the Heart of Luxor',
+                locDesc: 'Conveniently situated at Al Mahata in Luxor City, easy to reach anytime until 3 AM.',
+                openMaps: 'Open in Google Maps',
+                shareBtn: 'Share Location',
+                footerTag: 'Al Mahata, Luxor City • Open Daily till 3:00 AM',
+                footerCopy: '© 2026 Chicken Broast Luxor. All rights reserved.',
+                cartTitle: 'Your Order Cart',
+                typeDelivery: 'Delivery',
+                typeTakeaway: 'Takeaway',
+                typeDinein: 'Dine-in',
+                totalLabel: 'Total Amount:',
+                whatsappOrderBtn: 'Send Order via WhatsApp',
+                modalBookTitle: 'Reserve a Table',
+                confirmBookBtn: 'Confirm via WhatsApp',
+                submitRevBtn: 'Publish Review',
+                emptyCart: 'Your cart is empty. Add your favorite crispy meal from the menu!',
+                popularTag: 'Popular'
+            }
+        };
+
+        // --- Language Switcher ---
+        function toggleLanguage() {
+            currentLang = currentLang === 'ar' ? 'en' : 'ar';
+            const htmlEl = document.documentElement;
+            htmlEl.setAttribute('lang', currentLang);
+            htmlEl.setAttribute('dir', currentLang === 'ar' ? 'rtl' : 'ltr');
+            document.body.setAttribute('dir', currentLang === 'ar' ? 'rtl' : 'ltr');
+
+            document.getElementById('langBtnText').textContent = currentLang === 'ar' ? 'English' : 'العربية';
+
+            // Update all static text elements
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (translations[currentLang][key]) {
+                    el.textContent = translations[currentLang][key];
+                }
+            });
+
+            renderMenu();
+            renderCart();
+        }
+
+        // --- Render Menu Items ---
+        function renderMenu() {
+            const grid = document.getElementById('menuGrid');
+            const searchQuery = (document.getElementById('menuSearchInput')?.value || '').toLowerCase().trim();
+
+            const filtered = menuItems.filter(item => {
+                const matchesCat = currentCategory === 'all' || item.category === currentCategory;
+                const matchesSearch = !searchQuery ||
+                    item.nameAr.toLowerCase().includes(searchQuery) ||
+                    item.nameEn.toLowerCase().includes(searchQuery) ||
+                    item.descAr.toLowerCase().includes(searchQuery) ||
+                    item.descEn.toLowerCase().includes(searchQuery);
+                return matchesCat && matchesSearch;
+            });
+
+            if (filtered.length === 0) {
+                grid.innerHTML = `
+                    <div class="col-span-full text-center py-12 text-zinc-400">
+                        <p class="text-base font-bold">${currentLang === 'ar' ? 'لم يتم العثور على وجبات مطابقة لبحثك' : 'No matching dishes found'}</p>
+                    </div>
+                `;
+                return;
+            }
+
+            grid.innerHTML = filtered.map(item => `
+                <div class="glass-card rounded-3xl overflow-hidden flex flex-col justify-between group">
+                    <div>
+                        <div class="relative h-52 overflow-hidden bg-brand-dark">
+                            <img src="${item.img}" 
+                                 onerror="this.src='https://placehold.co/600x400/1C1C22/F59E0B?text=Chicken+Broast'" 
+                                 alt="${currentLang === 'ar' ? item.nameAr : item.nameEn}" 
+                                 class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                            ${item.popular ? `
+                                <span class="absolute top-3 start-3 px-3 py-1 rounded-full bg-amber-500 text-black text-xs font-black shadow-lg">
+                                    ★ ${translations[currentLang].popularTag}
+                                </span>
+                            ` : ''}
+                            <div class="absolute bottom-3 end-3 px-3 py-1.5 rounded-xl bg-black/80 backdrop-blur-md border border-white/10 text-amber-400 font-black text-sm">
+                                E£ ${item.price}
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-lg font-black text-white group-hover:text-amber-400 transition-colors">
+                                ${currentLang === 'ar' ? item.nameAr : item.nameEn}
+                            </h3>
+                            <p class="text-xs sm:text-sm text-zinc-400 mt-2 leading-relaxed">
+                                ${currentLang === 'ar' ? item.descAr : item.descEn}
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6">
+                        <button onclick="addToCart(${item.id})" class="w-full py-3 rounded-xl bg-white/5 hover:bg-amber-500 text-white hover:text-black border border-white/10 hover:border-amber-500 font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 transition-all active:scale-95">
+                            <i data-lucide="plus-circle" class="w-4 h-4"></i>
+                            <span>${currentLang === 'ar' ? 'أضف إلى السلة' : 'Add to Order'}</span>
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+            lucide.createIcons();
+        }
+
+        function filterMenu(category) {
+            currentCategory = category;
+            document.querySelectorAll('.cat-btn').forEach(btn => {
+                if (btn.getAttribute('data-cat') === category) {
+                    btn.classList.remove('bg-white/5', 'text-zinc-300');
+                    btn.classList.add('bg-amber-500', 'text-black');
+                } else {
+                    btn.classList.add('bg-white/5', 'text-zinc-300');
+                    btn.classList.remove('bg-amber-500', 'text-black');
+                }
+            });
+            renderMenu();
+        }
+
+        // --- Cart Logic ---
+        function addToCart(id) {
+            const existing = cart.find(c => c.id === id);
+            if (existing) {
+                existing.qty += 1;
+            } else {
+                const product = menuItems.find(m => m.id === id);
+                cart.push({...product, qty: 1});
+            }
+            updateCartBadge();
+            renderCart();
+            showToast(currentLang === 'ar' ? 'تمت إضافة الوجبة للسلة!' : 'Added to your order!');
+        }
+
+        function quickAddHeroMeal() {
+            addToCart(1);
+            toggleCart(true);
+        }
+
+        function changeQty(id, delta) {
+            const idx = cart.findIndex(c => c.id === id);
+            if (idx > -1) {
+                cart[idx].qty += delta;
+                if (cart[idx].qty <= 0) cart.splice(idx, 1);
+            }
+            updateCartBadge();
+            renderCart();
+        }
+
+        function updateCartBadge() {
+            const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
+            document.getElementById('cartCountBadge').textContent = totalItems;
+        }
+
+        function renderCart() {
+            const container = document.getElementById('cartItemsContainer');
+            const totalDisplay = document.getElementById('cartTotalDisplay');
+
+            if (cart.length === 0) {
+                container.innerHTML = `
+                    <div class="h-full flex flex-col items-center justify-center text-center py-12 text-zinc-500">
+                        <i data-lucide="shopping-bag" class="w-12 h-12 mb-3 opacity-30"></i>
+                        <p class="text-sm font-medium max-w-xs">${translations[currentLang].emptyCart}</p>
+                    </div>
+                `;
+                totalDisplay.textContent = 'E£ 0';
+                lucide.createIcons();
+                return;
+            }
+
+            let total = 0;
+            container.innerHTML = cart.map(item => {
+                const sub = item.price * item.qty;
+                total += sub;
+                return `
+                    <div class="p-4 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-between gap-3">
+                        <div class="flex-1">
+                            <h4 class="text-sm font-bold text-white">${currentLang === 'ar' ? item.nameAr : item.nameEn}</h4>
+                            <p class="text-xs text-amber-400 font-bold mt-1">E£ ${sub}</p>
+                        </div>
+                        <div class="flex items-center gap-2 bg-brand-dark p-1 rounded-xl border border-white/10">
+                            <button onclick="changeQty(${item.id}, -1)" class="w-7 h-7 rounded-lg hover:bg-white/10 text-white font-bold">-</button>
+                            <span class="text-xs font-black w-5 text-center">${item.qty}</span>
+                            <button onclick="changeQty(${item.id}, 1)" class="w-7 h-7 rounded-lg hover:bg-white/10 text-amber-400 font-bold">+</button>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            totalDisplay.textContent = `E£ ${total}`;
+            lucide.createIcons();
+        }
+
+        function setOrderType(type) {
+            orderType = type;
+            document.querySelectorAll('.order-type-btn').forEach(btn => {
+                btn.classList.remove('bg-amber-500', 'text-black', 'font-extrabold');
+                btn.classList.add('bg-white/5', 'text-zinc-300', 'font-bold');
+            });
+            const activeBtn = document.getElementById(`type-${type}`);
+            activeBtn.classList.remove('bg-white/5', 'text-zinc-300', 'font-bold');
+            activeBtn.classList.add('bg-amber-500', 'text-black', 'font-extrabold');
+        }
+
+        function checkoutWhatsApp() {
+            if (cart.length === 0) {
+                showToast(currentLang === 'ar' ? 'السلة فارغة! اختر وجبة أولاً' : 'Cart is empty!');
+                return;
+            }
+            const name = document.getElementById('customerName').value.trim() || (currentLang === 'ar' ? 'عميل الموقع' : 'Website Guest');
+            const address = document.getElementById('customerAddress').value.trim() || (currentLang === 'ar' ? 'الأقصر' : 'Luxor');
+            const total = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+
+            const itemsText = cart.map(i => `• ${i.qty}x ${i.nameAr} (${i.price * i.qty} E£)`).join('\n');
+            const msg = `مرحباً مطعم تشيكن بروست الأقصر 🍗\nطلب جديد من الموقع:\n\nنوع الطلب: ${orderType.toUpperCase()}\nالاسم: ${name}\nالعنوان/التفاصيل: ${address}\n\nالطلبات:\n${itemsText}\n\nالإجمالي: E£ ${total}`;
+
+            // Egyptian WhatsApp format for 010 03877136 -> 201003877136
+            const waUrl = `https://wa.me/201003877136?text=${encodeURIComponent(msg)}`;
+            window.open(waUrl, '_blank');
+        }
+
+        // --- Popular Times Interactive Chart ---
+        const popularData = {
+            fri: [20, 35, 50, 65, 85, 95, 75, 45],
+            thu: [15, 30, 45, 60, 80, 90, 70, 40],
+            sat: [25, 40, 55, 70, 85, 80, 60, 35]
+        };
+
+        function updatePopularChart() {
+            const day = document.getElementById('daySelector').value;
+            const values = popularData[day];
+            const container = document.getElementById('popularChartContainer');
+            container.innerHTML = values.map((val, idx) => {
+                const isLive = idx === 4;
+                return `
+                    <div class="flex-1 flex flex-col items-center gap-1 h-full justify-end group">
+                        <div style="height: ${val}%" class="w-full rounded-t-lg transition-all duration-500 ${isLive ? 'bg-gradient-to-t from-amber-600 to-amber-400 shadow-lg shadow-amber-500/30' : 'bg-white/15 group-hover:bg-amber-500/50'}"></div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        // --- Modals & Helpers ---
+        function toggleCart(open) {
+            const drawer = document.getElementById('cartDrawer');
+            drawer.classList.toggle('hidden', !open);
+        }
+
+        function toggleMobileMenu() {
+            document.getElementById('mobileMenu').classList.toggle('hidden');
+        }
+
+        function openBookingModal() {
+            const modal = document.getElementById('bookingModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+        function closeBookingModal() {
+            const modal = document.getElementById('bookingModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function submitBooking() {
+            const name = document.getElementById('bookName').value.trim() || 'زائر';
+            const phone = document.getElementById('bookPhone').value.trim() || '';
+            const guests = document.getElementById('bookGuests').value || '4';
+            const time = document.getElementById('bookTime').value || '21:00';
+            const msg = `مرحباً تشيكن بروست الأقصر 🍗\nأرغب في حجز طاولة:\nالاسم: ${name}\nالهاتف: ${phone}\nعدد الأفراد: ${guests}\nالوقت: ${time}`;
+            window.open(`https://wa.me/201003877136?text=${encodeURIComponent(msg)}`, '_blank');
+            closeBookingModal();
+        }
+
+        // --- Full Table Reservation Controls ---
+        function selectZone(zone) {
+            selectedZone = zone;
+            document.querySelectorAll('.zone-btn').forEach(btn => {
+                btn.classList.remove('bg-amber-500', 'text-black', 'font-extrabold');
+                btn.classList.add('bg-white/5', 'text-zinc-300', 'font-bold');
+            });
+            const active = document.getElementById(`zone-${zone}`);
+            active.classList.remove('bg-white/5', 'text-zinc-300', 'font-bold');
+            active.classList.add('bg-amber-500', 'text-black', 'font-extrabold');
+        }
+
+        function selectGuests(count) {
+            selectedGuestsCount = count;
+            document.querySelectorAll('.guest-pill').forEach(btn => {
+                const val = btn.textContent.includes('10') ? 12 : parseInt(btn.textContent);
+                if (val === count) {
+                    btn.classList.remove('bg-white/5', 'text-zinc-300', 'font-bold');
+                    btn.classList.add('bg-amber-500', 'text-black', 'font-black');
+                } else {
+                    btn.classList.add('bg-white/5', 'text-zinc-300', 'font-bold');
+                    btn.classList.remove('bg-amber-500', 'text-black', 'font-black');
+                }
+            });
+        }
+
+        function handleFullTableBooking(e) {
+            e.preventDefault();
+            const name = document.getElementById('resFullName').value.trim();
+            const phone = document.getElementById('resPhoneNum').value.trim();
+            const date = document.getElementById('resDate').value;
+            const time = document.getElementById('resTime').value;
+            const occasion = document.getElementById('resOccasion').value;
+            const notes = document.getElementById('resNotes').value.trim();
+            const includeCart = document.getElementById('includeCartInBooking').checked;
+
+            const zoneNames = {family: 'صالة العائلات', main: 'الصالة الرئيسية', window: 'بجوار الواجهة'};
+            let msg = `مرحباً مطعم تشيكن بروست الأقصر 🍗\n*طلب حجز طاولة مؤكد من الموقع:*\n\n`;
+            msg += `👤 الاسم: ${name}\n`;
+            msg += `📞 الهاتف: ${phone}\n`;
+            msg += `📅 التاريخ: ${date}\n`;
+            msg += `⏰ الوقت: ${time}\n`;
+            msg += `👥 عدد الضيوف: ${selectedGuestsCount === 12 ? '10+ أفراد' : selectedGuestsCount + ' أفراد'}\n`;
+            msg += `🪑 منطقة الجلوس: ${zoneNames[selectedZone]}\n`;
+            msg += `🎉 المناسبة: ${occasion}\n`;
+            if (notes) msg += `📝 ملاحظات: ${notes}\n`;
+
+            if (includeCart && cart.length > 0) {
+                const total = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+                const itemsText = cart.map(i => `• ${i.qty}x ${i.nameAr}`).join('\n');
+                msg += `\n🍽️ *وجبات مجهزة مسبقاً للطاولة:*\n${itemsText}\n💰 الإجمالي: E£ ${total}`;
+            }
+
+            window.open(`https://wa.me/201003877136?text=${encodeURIComponent(msg)}`, '_blank');
+            showToast(currentLang === 'ar' ? 'جاري تحويلك لتأكيد الحجز عبر واتساب!' : 'Redirecting to WhatsApp to confirm booking!');
+        }
+        function closeReviewModal() {
+            const modal = document.getElementById('reviewModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function submitNewReview() {
+            const author = document.getElementById('revAuthor').value.trim();
+            const text = document.getElementById('revText').value.trim();
+            if (!author || !text) {
+                showToast(currentLang === 'ar' ? 'يرجى كتابة الاسم والتقييم' : 'Please fill in your name and review');
+                return;
+            }
+            const grid = document.getElementById('reviewsGrid');
+            const card = document.createElement('div');
+            card.className = 'glass-card p-6 rounded-3xl flex flex-col justify-between space-y-4 border-amber-500/40';
+            card.innerHTML = `
+                <div>
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-amber-500 text-black font-black flex items-center justify-center">${author[0].toUpperCase()}</div>
+                            <div>
+                                <h4 class="font-bold text-white text-sm">${author}</h4>
+                                <span class="text-[11px] text-amber-400 font-semibold">Just now</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex text-amber-400 my-3">★★★★★</div>
+                    <p class="text-zinc-300 text-sm leading-relaxed">"${text}"</p>
+                </div>
+            `;
+            grid.prepend(card);
+            closeReviewModal();
+            showToast(currentLang === 'ar' ? 'شكراً لك! تم إضافة تقييمك' : 'Thank you! Your review has been added');
+        }
+
+        // Clipboard Copy using execCommand for iframe compatibility
+        function copyText(text) {
+            const tempInput = document.createElement('textarea');
+            tempInput.value = text;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+            showToast(currentLang === 'ar' ? `تم نسخ: ${text}` : `Copied: ${text}`);
+        }
+
+        function shareRestaurant() {
+            copyText('Chicken Broast Luxor - Al Mahata, Luxor (MJWV+RC Luxor) | Tel: 010 03877136');
+        }
+
+        function showToast(message) {
+            const box = document.getElementById('toastBox');
+            document.getElementById('toastMessage').textContent = message;
+            box.classList.remove('hidden');
+            setTimeout(() => box.classList.add('hidden'), 3000);
+        }
+
+        // Initialize on load
+        window.addEventListener('DOMContentLoaded', () => {
+            const dateInput = document.getElementById('resDate');
+            if (dateInput) dateInput.valueAsDate = new Date();
+            renderMenu();
+            renderCart();
+            updatePopularChart();
+            lucide.createIcons();
+        });
+    </script>
+</body>
+
+</html>
